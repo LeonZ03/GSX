@@ -1,3 +1,17 @@
+## 当前 r54：修正圈出的风挡下座凹陷和上部车头折面（覆盖历史状态）
+
+唯一源 `reconstruction_v2/model_history/GSX250R.blend`；本地模型提交 `c41c4006a614abfd0501866bc26e26d41adc5041`，已从 Git 回读 SHA256 与保存源一致。Blender 5.2.2 LTS / MCP CLI，无 Computer Use、无子智能体。B/C 与 1:1 仍 NOT_PASSED。
+
+- 用户指出俯斜视角下风挡周围像被砸扁。本轮重新查看 0003/0011，修正旧风挡被固定后造成的中央下陷：重建可见 `Body_WindscreenSeat`，形成向前抬起的主斜面、纵向折脊、两侧斜切及回折。434 点四边控制，保留细分/壳厚与折线属性。
+- 同步移动 `Tool_R53NoseCage` 的 351 个上眉/额部控制点，补 52 条纵向折线控制；保留 `Body_NoseAssembly` 和 `Tool_R49NoseJoint` 依赖。旧隐藏 r51/其他前罩控制不能覆盖现行件。主灯、位置灯主体和下侧尖未在本轮重塑。
+- `Windscreen` 改为 310 点透明上片，与新下座的坡度衔接；新增上沿密封条、四处薄安装台和藏于背面的折弯支承，重定位现有 r53 紧固件。先前候选外露横条已否决；最终支承折角按路径法向处理厚度，不能恢复到旧直条候选。
+- 39 个作用域对象开放边/非流形/零面积/未解释自交 0，18 组指定非配合表面交叉 0；26 组有意安装连接均有表面接触。25 个修改源和 1178 个保护源几何/变换签名保存后回读一致。相机/镜杆/附件源保持；依赖曲面允许随新上眉重新求值。这是局部几何检查，不是全车装配或实车精度认证。
+- `save_upper_head_r54.py` 核对父源/实现/候选 QA 指纹和严格一致的重放报告、导出控制，再保存原文件；重开源核对签名并出四视图。没有把候选 QA 冒充保存后完整重跑。`qa/r54_save_status.json` complete/source_unchanged_by_render，`qa/r54_history_verified.json` Git 哈希一致。
+- 对照 `renders/r54_upper_head_comparison.jpg`；四图 `renders/upper_head_r54/r54_{user_oblique,oblique,side,front}.png`。改前/改后使用同视角与相同灰模显示；照片未做精确相机标定。渲染缓存不保存，唯一源仍保留透明上片。
+- `rebuild_upper_head_r54.apply()` 只接受新读取的 r53，禁止在当前 r54 重复运行；控制见 `data/current_controls/*_r54.json` 和 manifest。`Body_WindscreenSeat` 已从旧隐藏控制变成可见实体，不能再按旧 21 点数据处理。壳厚及隐藏支承尺寸均为构造推定、非制造数据。
+- 主灯偏圆、光学分区简单、位置灯/下侧尖比例、侧包围折面与整体形似仍待联合修正，不声称本轮完成 1:1。详细 `reviews/r54_upper_head.md`。照片、模型、渲染、QA 仅本地，未推送；不启动最终 PBR/4K/导出。
+
+---
 ## 2026-09-21 r53 车头差异自查（模型未改）
 
 用户要求自行观察并描述车头仍与参考的差异。本轮通过 Blender MCP 从当前唯一 r53 源生成较平视、不透明透镜轮廓检查和隐藏透镜灯碗检查，源 SHA256 不变，模型提交仍为 `359147d`。无子智能体、无 Computer Use。
