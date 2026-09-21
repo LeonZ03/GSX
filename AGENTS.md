@@ -1,3 +1,18 @@
+## 当前 r52：参考图差异复核与前脸首批比例修正（覆盖历史状态）
+
+唯一源 `reconstruction_v2/model_history/GSX250R.blend`；本地模型提交 `7d0fc04ba22d66f4f90e8c0e985906c9eae9b608`，已从 Git 回读 SHA256 一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use、无子智能体。B/C 与 1:1 仍 NOT_PASSED。
+
+- 重点复核用户指定 0003/0004 线框，并查看 references/3d 全部 10 图。车身当前主要差异：侧包围过平、发动机开口及下回折不准，油箱过圆、座下侧盖过直、后座/尾罩过厚。详细清单 `reconstruction_v2/reviews/r52_reference_shape_review.md`。
+- 本轮只改前脸：同一空间变形场收窄主灯下半部、抬高灯底/中央下巴，前罩肩脊后掠；风挡既有网格下部赋不透明深灰检查材质，上部保持透明。灯组安装件同步形变，保留实时接缝与车主改装件。没有重建大侧包围/油箱/座尾，也没有宣称外罩轮廓已准确。
+- 主灯求值包络宽 207.79→176.53 mm，高 172.10→130.13 mm，仅模型测量，非参考实测。位置灯薄壳先统一三角化并细分后形变，已处理首候选的局部翻面。
+- 候选 18 对象边界/非流形/零面积/未解释自交 0，8 组邻面交叉 0；前罩 1 主体，侧包围和驾驶位内板各 2。1158 个受保护对象的源几何/变换签名不变，含原有相机；实时依赖接口仍重新求值。不是全车检查或形似验收。
+- 保存时核对同一父文件/修改实现/候选 QA 指纹及严格相同的重放报告，复用通过的候选完整审计；保存后重新打开检查 16 个修改作用域对象和 1158 个保护源签名，再出正式三视图。`qa/r52_save_status.json` 为 complete/readback_verified/render_did_not_change_source；没有把渲染缓存写回源。
+- 正式图 `renders/reference_r52/r52_{front,rear,face}.png`，对照 `renders/r52_reference_comparison.jpg`（均在 reconstruction_v2 下）。检查相机只是人工轮心/轮胎包络估计，后侧仍有视角差，不能当精确照片标定或 IoU 通过。
+- 当前新增源控制为 `data/current_controls/*_r52.json`（16 个），包含材质索引。旧 r51 灯具/鼻罩控制不能覆盖。`refine_front_r52.apply` 仅用于新读取的已提交 r51，不在改过的候选场景重复调用；`save_reviewed_r52` 需本地复核指纹。完整历史重放未认证。
+- 模型及含参考图的对照仅本地。下一批优先侧包围的大曲面/开口和车头外轮廓，再校油箱、座尾；不启动最终 PBR/4K/导出。
+
+---
+
 ## 当前r51：用户下载多视图后的前脸重建（覆盖历史状态）
 
 唯一源 `reconstruction_v2/model_history/GSX250R.blend`；本地模型提交 `220d8ef7d6e5865033ae05b7bd0a8826d1056a49`，Git回读SHA256一致。Blender 5.2.2 LTS / MCP CLI，无Computer Use，无新子智能体。B/C仍NOT_PASSED。

@@ -1,5 +1,5 @@
 {
-  "revision": "r51",
+  "revision": "r52",
   "status": "NOT_PASSED",
   "files": {
     "assembly_r45.json": "aea44ff17d08cd984cdbd91e114a7cfa9ebb88019d66225d313da00b56688c9e",
@@ -60,16 +60,32 @@
     "tank_r47_pose.json": "e2b457f086745978642058e7860f0abca35edb84ba9e31cd0b11848c9bb6cb27",
     "tank_trim_r47_interface.json": "4dadc07eb5735b2e33f104ef08f492ebb6cf73ff2e1caecfe1c41854eb529058",
     "Tool_R51NoseCage_r51.json": "8178e27a57e74ce01979118fc35433e3f912a5e7e9a08792d3b5e462202b1e1a",
-    "Windscreen.json": "c3a1a236c58aa0f11ae4e90418e35dce1e126fa11a91a06420476e6e5015c822"
+    "Windscreen.json": "c3a1a236c58aa0f11ae4e90418e35dce1e126fa11a91a06420476e6e5015c822",
+    "Headlight_BulbSocket_r52.json": "eac5a3c61156bdd588ae08a22e5fc2d273637c8e54e9b538ae99e442f0f2d481",
+    "Headlight_Bulb_r52.json": "306bdfdc05fb0db0cabbab880f6d2dc9a82db538b92056b39c67721036c02877",
+    "Headlight_FilamentShield_r52.json": "a1627005615d999cce4056aeecdaf26b2e36ba47f4cd74a8019b402be1d09eda",
+    "Headlight_FilamentSupport_r52.json": "1100cb10a6e460f4b34ff56246466a7cc104fca849e0c710e579d9de5ffe3fb7",
+    "Headlight_Housing_r52.json": "c4f4e90a36df1cbbc0efec04b28b2a668a4c59aefb300a242b81563e5367a291",
+    "Headlight_InnerMask_r52.json": "a3a4410349bab22be37367f077bcc3279198d11c1dc9c2894cef93f1340c0090",
+    "Headlight_Lens_r52.json": "8b8cc6f569d4725c41dc570b2033c1bdccda7cbba48e744ad1a84823f1027491",
+    "Headlight_Mount_L_r52.json": "f8863e37ddf22baa81b380255fa7d781f0e10f333f6edcf3b5c46e8f7a68fcc5",
+    "Headlight_Mount_R_r52.json": "78fa52c85d430c4b6beef58f7e010d5ece66653db870dea9c2adb973ff1d9fa9",
+    "Headlight_PositionLens_L_r52.json": "95520a9f06b0f6cd8ead7985941ba97e8628b6043ac222eef94e0101533e6c8f",
+    "Headlight_PositionLens_R_r52.json": "d844da6cd1914df8e359af837ddd99d9e83185ed9f353b6b71f6de1131d177f2",
+    "Headlight_PositionReflector_L_r52.json": "592be1c2a53e0527fd231c8e15c0663949816ed2d960cbde1b22ae89dd2f079f",
+    "Headlight_PositionReflector_R_r52.json": "28192a2bd71939e20a7ac24a021f0d4af38b2634285abef90ce4bbb65b115639",
+    "Headlight_Reflector_r52.json": "361351b94df436fd5244733cdb136c84fa96d945fea2b0dcaea7d2a2fd2afbdc",
+    "Tool_R51NoseCage_r52.json": "588b2c53bbc5c811e5b14b6783cf3e675ce983b2db36787f79c740603b0895b6",
+    "Windscreen_r52.json": "3ad350910f9fbfba945a391afbc474dc1fe8dc55bd14abac4d2cdb74d16a1fa5"
   },
-  "replay": "Checkpointed r50 -> integrate_r51.run() through Blender MCP. Requires archived r50 parent fender control. Reject repeat on r51. Never save render-cache edits. Full independent historical replay not certified.",
-  "model_local_commit": "220d8ef7d6e5865033ae05b7bd0a8826d1056a49",
+  "replay": "Fresh committed r51 -> refine_front_r52.apply, full candidate audit and visual review, then save_reviewed_r52 with parent/implementation/report hashes and identical replay report. Reopen saved source to verify modified/protected signatures. Local review-camera inputs are required; no complete historical replay certification. Do not save render caches.",
+  "model_local_commit": "7d0fc04ba22d66f4f90e8c0e985906c9eae9b608",
   "superseded": {
     "assembly_r45.json": "Frame, plate carrier, headlamp, windscreen and front shell records additionally superseded by r47; not a full current assembly.",
     "Body_Tank.json": "Use tank_r47_control.json; r46 tank shape is obsolete.",
     "Headlight_PositionLens.json": "Use Headlight_PositionLens_r50.json, explicit closed mesh plus mirror.",
     "position_lamp_bezel.json": "Superseded by Headlight_PositionSeat_L_r50.json and Headlight_PositionSeat_R_r50.json.",
-    "Headlight_Lens.json": "Superseded by Headlight_Lens_r51.json, explicit closed mesh.",
+    "Headlight_Lens.json": "Use Headlight_Lens_r52.json; r52 reviewed source geometry/material assignments.",
     "shell_front_r47_layout.json": "Front cowl side boundaries additionally superseded by shell_r49_layout.json; other r47 components retained except r48 plate/frame updates.",
     "saddle_r48_control.json": "This file records estimated section parameters only. Editable mesh grid and faces are in Seat_Rider.json (80 points, units mm).",
     "owner_r48_layout.json": "Plate and hardware retained. Seat-side upper return, nose cheek/return/cowl and cockpit panel now use r49 controls and live neighbor seam tools.",
@@ -81,6 +97,17 @@
     "Headlight_InnerMask_r50.json": "Superseded by r51 explicit mesh plus live fit and finish modifiers.",
     "Headlight_PositionLens_r50.json": "Superseded by separate Headlight_PositionLens_L/R_r51.json.",
     "front_junction_r50.json": "Old aperture return is retained hidden for history, no longer drives r51 nose.",
-    "Fender_Front.json": "Current 13x11 crown control; parent r50 13x7 archived separately."
-  }
+    "Fender_Front.json": "Current 13x11 crown control; parent r50 13x7 archived separately.",
+    "Headlight_Housing_r51.json": "Use Headlight_Housing_r52.json; r52 reviewed source geometry/material assignments.",
+    "Headlight_InnerMask_r51.json": "Use Headlight_InnerMask_r52.json; r52 reviewed source geometry/material assignments.",
+    "Headlight_Lens_r51.json": "Use Headlight_Lens_r52.json; r52 reviewed source geometry/material assignments.",
+    "Headlight_PositionLens_L_r51.json": "Use Headlight_PositionLens_L_r52.json; r52 reviewed source geometry/material assignments.",
+    "Headlight_PositionLens_R_r51.json": "Use Headlight_PositionLens_R_r52.json; r52 reviewed source geometry/material assignments.",
+    "Headlight_PositionReflector_L_r51.json": "Use Headlight_PositionReflector_L_r52.json; r52 reviewed source geometry/material assignments.",
+    "Headlight_PositionReflector_R_r51.json": "Use Headlight_PositionReflector_R_r52.json; r52 reviewed source geometry/material assignments.",
+    "Headlight_Reflector_r51.json": "Use Headlight_Reflector_r52.json; r52 reviewed source geometry/material assignments.",
+    "Tool_R51NoseCage_r51.json": "Use Tool_R51NoseCage_r52.json; r52 reviewed source geometry/material assignments.",
+    "Windscreen.json": "Use Windscreen_r52.json; r52 reviewed source geometry/material assignments."
+  },
+  "scope_r52": "Front proportions and lower windscreen mask only; body-side/tank/seat/tail source controls remain r51. No photo 1:1 acceptance."
 }

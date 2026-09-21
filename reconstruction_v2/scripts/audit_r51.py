@@ -4,7 +4,7 @@ from pathlib import Path
 from mathutils.bvhtree import BVHTree
 from audit_fuel_cap_r38 import one_sided_boundary_contact
 V=Path(__file__).resolve().parents[1]
-def run(s):
+def run(s,revision='r51',output_path=None):
  dg=bpy.context.evaluated_depsgraph_get();data={};q={}
  names=['Body_NoseAssembly','Headlight_Lens','Headlight_InnerMask','Headlight_Reflector','Headlight_Housing','Headlight_PositionLens_L','Headlight_PositionLens_R','Mirror_L','Mirror_R','Mirror_Glass_L','Mirror_Glass_R','Indicator_Rear_Housing_L','Indicator_Rear_Housing_R','Indicator_Rear_Lens_L','Indicator_Rear_Lens_R','Body_SideFairing','Cockpit_InnerPanel','Fender_Front']
  for n in names:
@@ -25,5 +25,5 @@ def run(s):
  pairs={}
  for a,b in [('Body_NoseAssembly','Headlight_Lens'),('Body_NoseAssembly','Headlight_InnerMask'),('Body_NoseAssembly','Headlight_PositionLens_L'),('Body_NoseAssembly','Headlight_PositionLens_R'),('Body_NoseAssembly','Body_SideFairing'),('Body_NoseAssembly','Cockpit_InnerPanel'),('Headlight_Lens','Headlight_Reflector'),('Headlight_Lens','Headlight_Housing')]:
   pairs[a+'/'+b]=len(data[a][2].overlap(data[b][2]))
- report={'revision':'r51','quality':q,'surface_crossing_candidates':pairs,'acceptance':'NOT_PASSED; no photo IoU/keypoint certification; mounting and other pairs outside scope'}
- (V/'qa/r51_geometry.json').write_text(json.dumps(report,indent=2));return report
+ report={'revision':revision,'quality':q,'surface_crossing_candidates':pairs,'acceptance':'NOT_PASSED; no photo IoU/keypoint certification; mounting and other pairs outside scope'}
+ Path(output_path or V/'qa/r51_geometry.json').write_text(json.dumps(report,indent=2));return report
