@@ -1,3 +1,33 @@
+## 当前 r56：本轮继续修正灯口与上眉折面（覆盖历史状态）
+
+唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 a96333de83ca4a2d52f786eeab6abcfb41f8b6ba，已从 Git 回读验证 SHA256 一致。本轮从 r54 连续迭代 r55、r56，Blender 5.2.2 LTS / MCP CLI；无 Computer Use、无子智能体。用户“全部角度完全一致”的要求尚未实现，B/C 与形似保持 NOT_PASSED。
+
+- r55 的两翼下缘、侧包围上缘接缝、风挡及中央下座宽度已保存。继续查看参考后，r56 给主灯上沿补中间浅凹弧，下沿改为更连续的 U 形；透镜、后壳、灯碗、灯框和位置灯联动重建，缩窄并降低灯口凸棱。光学分区仍为可见几何近似，非精确光学模型。
+- 上眉沿已有纵向折线改动 48 个内部控制点、增强 52 条既有折线边，共享外缘保持；四处安装台与内支承重新贴合。权威源为 Tool_R53NoseCage_r56.json，不能根据对象旧名字认为它还是 r53。
+- 候选审计仍为 45 个相关对象、20 组指定非配合邻面和 26 组安装接触。开放边/非流形/零面积均 0；44 个对象未解释自交 0。Body_TankSideTrim 的 36 组既有自交候选与未改 r54 基线网格指纹一致，继续明确保留为未修复，不算检查通过。指定邻面交叉 0，安装接触均存在。
+- 保存前对父源、实现、几何 QA 进行指纹核对，再重放并逐值比候选、逐文件比控制导出。保存后回读 38 个修改源与 1165 个保护源签名一致。完整几何审计来自严格一致候选，不冒充保存后又跑了全量审计。
+- 正式十视图路径 renders/head_r56/r56_*.png，总览 renders/r56_head_all_angles.jpg；本轮参考/r54/r56 对照 renders/r56_head_comparison.jpg。optics 图临时隐藏透镜，仅供灯碗检查。检查相机不等于精确参考标定，渲染缓存不可保存。最终作业与历史验证见 qa/r56_save_status.json、qa/r56_history_verified.json。
+- 入口 rebuild_optics_r56.apply() 只接受新打开的 r55；当前 r56 禁止重复调用。新增控制 data/current_controls/*_r56.json，其余保留源依 manifest 与当前 blend，不得批量用旧入口覆盖。
+- 仍有上眉外侧拐点、侧罩曲率、驾驶位内衬和光学逐片分区差异。参考相机未精确标定，原图也没有覆盖连续全部方位，不能报告全角度 1:1 通过。未启动最终材质/PBR/4K/导出。模型、参考、渲染和 QA 仅本地，未推送。
+- 交互式 MCP 127.0.0.1:9876 本轮检查未连接；只确认磁盘源更新，不能声称已刷新用户打开的 Blender 窗口。详细说明 reviews/r56_head_iteration.md。
+
+---
+## 当前 r55：车头多角度连续迭代（覆盖历史状态）
+
+唯一源 `reconstruction_v2/model_history/GSX250R.blend`；模型本地提交 `c7d1a1477c1689e94933d1b3896209ceedeb91cc`，Git 回读 SHA256 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use、无子智能体。用户要求所有角度完全一致，此目标仍未达到；B/C 与 1:1 继续 NOT_PASSED。
+
+- 主灯重新建立较窄的上肩和连续 U 形底边，连同透镜、反射碗、后壳、遮光圈与灯泡支承联动；下部通过连续空间变形变得更直立。最大 40 mm 后移/12 mm 下移是候选构造变形值，不是实测误差。
+- 位置灯向外上方展开，透镜、反射器、窄嵌边与实际开口共同重建；开口工具沿深度分段以跟随变形。灯口新增翻边、凸棱、肩部回折和下唇，灯框 0.4 mm 体素整理只作构造清理。旧 r53/r51 光学控制不得覆盖当前件。
+- 两翼前下端缩短、后下角上收，增加上罩转入侧罩的连续折线。中间候选侧面出现大缝，已否决并改动 `Body_SideFairing` 的上缘接边；仍为 77 点源网格，底沿控制未动，其他过渡点按权重跟随。保留 `Tool_R49NoseJoint`、侧饰板切削与碎片过滤依赖。
+- 风挡、中央下座、上沿密封条宽度一起乘 0.86，并重新定位安装台、内支承与紧固件。保留 r54 的中央斜面、纵向折脊及透明上片。
+- 本次查 45 个相关对象：开放边/非流形/零面积均 0；其中 44 个未解释自交 0，`Body_TankSideTrim` 仍有 36 组既有自交候选。单独回读未改 r54 后确认该件求值网格 SHA256 与计数完全一致，本轮未修复、未把它标成通过。20 组指定非配合面交叉 0；26 组指定安装接触均存在。不是全车认证。
+- 保存前核对父源/实现/QA 指纹；重放以规范化 JSON 逐值比较（仅统一 tuple/list 容器），再逐文件对比控制导出。保存后回读 45 个修改源与 1156 个保护源签名一致。完整几何审计来自严格一致的候选，没有冒充保存后全量重跑。
+- 正式 10 张检查图从保存源重新读取生成：`renders/head_r55/r55_{front,left,right,left_side,right_side,top,cockpit,optics,reference_front,reference_rear}.png`。optics 临时隐藏透镜，仅是灯碗诊断。渲染缓存禁止保存；`qa/r55_save_status.json` complete/source_unchanged_by_render；`qa/r55_history_verified.json` Git 回读一致。
+- 对照 `renders/r55_head_comparison.jpg`、总览 `renders/r55_head_all_angles.jpg`。模型改前改后相机/灰模显示一致；参考相机未精确标定，不以裁切对照宣称毫米或百分比准确。照片、模型、对照和 QA 仅本地，未推送。
+- `rebuild_head_r55.apply()` 仅从新读取的 r54 使用；当前 r55 禁止重复执行或直接执行旧构建入口。新权威控制 `data/current_controls/*_r55.json`，manifest 已更新；前罩驱动名称仍是 `Tool_R53NoseCage`，不能据对象名称认定它仍是 r53 数据。
+- 上眉外侧拐点、灯碗逐片光学分区、侧罩曲率与驾驶位内衬仍有可见差异，现有商品图也未覆盖连续全部方位。详细记录 `reviews/r55_head_iteration.md`。不宣称已达到用户“全角度完全一致”，不进入最终贴花/PBR/4K/导出。
+
+---
 ## 当前 r54：修正圈出的风挡下座凹陷和上部车头折面（覆盖历史状态）
 
 唯一源 `reconstruction_v2/model_history/GSX250R.blend`；本地模型提交 `c41c4006a614abfd0501866bc26e26d41adc5041`，已从 Git 回读 SHA256 与保存源一致。Blender 5.2.2 LTS / MCP CLI，无 Computer Use、无子智能体。B/C 与 1:1 仍 NOT_PASSED。
