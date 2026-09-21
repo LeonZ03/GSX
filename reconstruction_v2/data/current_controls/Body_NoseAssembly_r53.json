@@ -1,0 +1,39 @@
+{
+  "name": "Body_NoseAssembly",
+  "revision": "r53",
+  "units": "mm",
+  "vertices_mm": [],
+  "faces": [],
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "crease_edge": null,
+  "materials": [
+    "MAT_Gray_shell.001"
+  ],
+  "material_indices": [],
+  "status": "VISUAL_ESTIMATE_NOT_PASSED"
+}
