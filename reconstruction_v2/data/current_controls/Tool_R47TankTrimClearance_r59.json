@@ -1,0 +1,37 @@
+{
+  "name": "Tool_R47TankTrimClearance",
+  "revision": "r59",
+  "units": "mm",
+  "vertices_mm": [],
+  "faces": [],
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "creases": null,
+  "materials": [],
+  "material_indices": [],
+  "status": "REFERENCE_DERIVED_NOT_MEASURED"
+}
