@@ -1,5 +1,5 @@
 {
-  "revision": "r56",
+  "revision": "r57",
   "status": "NOT_PASSED",
   "files": {
     "assembly_r45.json": "aea44ff17d08cd984cdbd91e114a7cfa9ebb88019d66225d313da00b56688c9e",
@@ -211,10 +211,32 @@
     "Windscreen_R54_Tie_L_0_r56.json": "61dfe29dfc5996f423ce9ff368c4d1d080483a52e0cbcb714be9c0b0aa3d9c18",
     "Windscreen_R54_Tie_L_1_r56.json": "8d2594f0b87c39a22df9adc911bef5cdde2bce78870430aa39928a7ed8ecf9f7",
     "Windscreen_R54_Tie_R_0_r56.json": "39d7b96bb83563613494e1bfe6ac79f0ae43279a24be7e6babb1fdf19362fbaa",
-    "Windscreen_R54_Tie_R_1_r56.json": "692971b49da21dce16882f0953225b781d940b7e9d9dcb19d2cd73f4be8fd477"
+    "Windscreen_R54_Tie_R_1_r56.json": "692971b49da21dce16882f0953225b781d940b7e9d9dcb19d2cd73f4be8fd477",
+    "Body_NoseAssembly_r57.json": "14d96f85adfd6a7aee7b6bc03e148cc16f01113d908e563a7e1dd73ca35f7762",
+    "Body_SideFairing_r57.json": "0887e122698427dd1e27d39ee6f4b549e61b6b4ef3c6ccb114442dce88e8e601",
+    "Headlight_InnerMask_r57.json": "b0df5493b2e123faf82ab75fb64bfa1dbca8b9872ecd361d5a74396ff26c1738",
+    "Headlight_PositionLens_L_r57.json": "88dbfebf1a81e84325416a72e9a743790413d084bdf18870c5dc8898db28a05a",
+    "Headlight_PositionLens_R_r57.json": "6d9e9edf8110bc2ad9117fcc322272bafa34b1c7e4a9401a9b098c4dccf7936e",
+    "Headlight_PositionReflector_L_r57.json": "789b110b77fe91a3540af06e4cac03670b08576aed292630f86451a81982835d",
+    "Headlight_PositionReflector_R_r57.json": "858cfc8468ceefa51bbc1003afb33cac0700272a01cc933a7b3b1617c099fbf2",
+    "Headlight_PositionSeat_L_r57.json": "b25a8c05f142ad102d3fe4c084a6d8a262dc9239e2f4416f9d70036df99764e5",
+    "Headlight_PositionSeat_R_r57.json": "dfeb3b4da13da3976b467ab6b0cf6d588be9fe056283e35fcec1da5328c0edf3",
+    "Indicator_Base_L_r57.json": "b41dcbfabd88c521060e8e0dc3ad68027bbfc1458beb19b1799352de7e2023b5",
+    "Indicator_Base_R_r57.json": "94386a2e307eceb9caf0898898328f0663be8b83c7888c9da8022dd9ac12b353",
+    "Indicator_Bulb_L_r57.json": "fbcfd89849c2a7fa7f11a755e79150a34ac1cc14b08667e42a74d971240a6999",
+    "Indicator_Bulb_R_r57.json": "1dcfef37765aeae7e9c24d14d2fa0fd527f70c5fdaa0f1b92a5ac0b8be0826c1",
+    "Indicator_L_r57.json": "bc67a22fcf10a487997e5a9944523b1f7e44da04409d9de39d2e54a59c52b98d",
+    "Indicator_MountNut_L_r57.json": "78ded02007e9ee4e6860a6073dce76a170246fd9cfd5f6b8aa0d3a6907f47a1d",
+    "Indicator_MountNut_R_r57.json": "e3a75ada7043851f2ada3679a00fe128abd4cff21d3386c24d52913a2ec4e77e",
+    "Indicator_R_r57.json": "8c73933e2953b3aed12f792fbb45f335a962c277ef260dbea23bfe7ac1d84ce0",
+    "Indicator_Stem_L_r57.json": "704a135e242dde2af13e39aaec95f38b2111ad26ce5074473be068587c59016a",
+    "Indicator_Stem_R_r57.json": "b52cb78184cd12630b668fc0550cdd1f3637b86e7feaa36fa6824b53779e0ebf",
+    "Tool_R53NoseCage_r57.json": "e224d1fa263ce3997ce539e1f3b7b9570ed313d31bced006c231932bb5839abb",
+    "Tool_R53PositionOpening_L_r57.json": "a28d1d2e46753be0703433095a33ac6273e8d821885ca3c2dceadd568417eaca",
+    "Tool_R53PositionOpening_R_r57.json": "a8a318c2a801ed0031a223f91cb8f1ad2631cab2396061438342bfa5c3520c38"
   },
-  "replay": "Fresh committed r55 -> rebuild_optics_r56.apply; full candidate review then exact replay and saved-source readback. Update model_local_commit after local Git archival; never save render caches.",
-  "model_local_commit": "a96333de83ca4a2d52f786eeab6abcfb41f8b6ba",
+  "replay": "Fresh committed r56 -> rebuild_head_side_r57.apply; full candidate review then exact replay and saved-source readback. Update model_local_commit after local Git archival; never save render caches.",
+  "model_local_commit": "7321f4d967f85e9eb6511f6d0992fd806e15da5c",
   "superseded": {
     "assembly_r45.json": "Frame, plate carrier, headlamp, windscreen and front shell records additionally superseded by r47; not a full current assembly.",
     "Body_Tank.json": "Use tank_r47_control.json; r46 tank shape is obsolete.",
@@ -412,6 +434,36 @@
       "Windscreen_R54_Tie_R_1"
     ],
     "supersedes": "r55 optical geometry, brow interior rails and fitted mounts; r55 lower shell boundaries, side-fairing and upper-cowl retained",
+    "acceptance": "NOT_PASSED; no measured or calibrated 1:1 certification"
+  },
+  "r57": {
+    "entry": "rebuild_head_side_r57.apply; fresh committed r56 only",
+    "shell_driver": "Tool_R53NoseCage_r57.json",
+    "changed": [
+      "Body_NoseAssembly",
+      "Body_SideFairing",
+      "Headlight_InnerMask",
+      "Headlight_PositionLens_L",
+      "Headlight_PositionLens_R",
+      "Headlight_PositionReflector_L",
+      "Headlight_PositionReflector_R",
+      "Headlight_PositionSeat_L",
+      "Headlight_PositionSeat_R",
+      "Indicator_Base_L",
+      "Indicator_Base_R",
+      "Indicator_Bulb_L",
+      "Indicator_Bulb_R",
+      "Indicator_L",
+      "Indicator_MountNut_L",
+      "Indicator_MountNut_R",
+      "Indicator_R",
+      "Indicator_Stem_L",
+      "Indicator_Stem_R",
+      "Tool_R53NoseCage",
+      "Tool_R53PositionOpening_L",
+      "Tool_R53PositionOpening_R"
+    ],
+    "supersedes": "r56 cheek and return boundaries, side-fairing upper interface, mask outer boundary and front indicator placement; main optical and upper-cowl geometry retained",
     "acceptance": "NOT_PASSED; no measured or calibrated 1:1 certification"
   }
 }
