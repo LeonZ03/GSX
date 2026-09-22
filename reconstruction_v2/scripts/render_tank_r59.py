@@ -4,7 +4,7 @@ from pathlib import Path
 from mathutils import Vector
 V=Path(__file__).resolve().parents[1]
 
-def run(tag):
+def run(tag,folder_name='tank_r59',context_extra=()):
     s=bpy.context.scene;dg=bpy.context.evaluated_depsgraph_get();cache=[]
     for n in ['Body_Tank','Body_TankSideTrim','Body_SeatSide','Seat_Rider','Body_NoseAssembly','Body_SideFairing','Cockpit_InnerPanel','Body_BellyPan']:
         o=s.objects[n];ev=o.evaluated_get(dg)
@@ -22,7 +22,7 @@ def run(tag):
     sh.background_type='VIEWPORT';sh.background_color=(1,1,1)
     s.render.resolution_x=s.render.resolution_y=1000;s.render.resolution_percentage=100
     s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGBA';s.render.use_border=False;s.render.film_transparent=False
-    folder=V/'renders/tank_r59';folder.mkdir(exist_ok=True);out={}
+    folder=V/'renders'/folder_name;folder.mkdir(exist_ok=True);out={}
     specs=[('context_side',(-3,.035,.92),(0,.035,.86),1.32),
            ('context_rear',(-.9,-1.5,1.75),(0,.025,.89),.95),
            ('context_front',(-1.1,1.3,1.55),(0,.05,.90),1.10),
@@ -31,6 +31,7 @@ def run(tag):
            ('rear',(-.9,-1.0,1.40),(0,.07,.88),.70),
            ('top',(0,.07,2),(0,.07,.88),.67),
            ('rider',(0,-1.3,1.25),(0,.07,.88),.67)]
+    specs[3:3]=list(context_extra)
     for key,eye,target,scale in specs:
         if key=='side':
             for o in s.objects:

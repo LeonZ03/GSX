@@ -1,5 +1,5 @@
 {
-  "revision": "r59",
+  "revision": "r60",
   "status": "NOT_PASSED",
   "files": {
     "assembly_r45.json": "aea44ff17d08cd984cdbd91e114a7cfa9ebb88019d66225d313da00b56688c9e",
@@ -260,10 +260,12 @@
     "Tool_FuelCapRecess_r59.json": "82f91bb3e9a4074e8bdd5273d5e2c86a35b46f00eb4a16be8f56850962d490f7",
     "Tool_R47TankTrimClearance_r59.json": "022e0951fd1e6692444b97eb9fb7d649f4873fedc3d29b10ece7b5a93423ec3e",
     "Tool_RiderTankClearance_r59.json": "89327fa308314b1d8996bfcad0a6390a493a2181d13b9e43bce644137a117bf6",
-    "Tool_TankR47SurfaceNormals_r59.json": "d3287496fc4219479f5be8b9bb31de3f6d21364455840c38f5fbc0d1793c9cce"
+    "Tool_TankR47SurfaceNormals_r59.json": "d3287496fc4219479f5be8b9bb31de3f6d21364455840c38f5fbc0d1793c9cce",
+    "Body_Tank_r60.json": "25cbf0260c1ca059d5ea6c757160e2c77eafef9eb2420a1f6a05180213265536",
+    "Tool_TankR47SurfaceNormals_r60.json": "e8359157faa3de7f6d0952ddc3a87eb93d84894889b0cb184a5e4fe9cfb46e94"
   },
-  "replay": "Fresh committed r58 -> rebuild_tank_r59.apply; exact reviewed replay and saved-source readback; never save render caches.",
-  "model_local_commit": "3325d9413f50cca777939ae784f101ced5b144a1",
+  "replay": "Fresh committed r59 -> refine_tank_r60.apply; exact reviewed replay and saved-source readback; never save render caches.",
+  "model_local_commit": "018698b13b5a84b746e15b40603079115675f77d",
   "superseded": {
     "assembly_r45.json": "Frame, plate carrier, headlamp, windscreen and front shell records additionally superseded by r47; not a full current assembly.",
     "Body_Tank.json": "Use tank_r47_control.json; r46 tank shape is obsolete.",
@@ -503,7 +505,7 @@
     "acceptance": "NOT_PASSED; no measured or calibrated 1:1 certification",
     "model_local_commit": "09b625abd1e3acca1f12fd55650687dfd84b3254"
   },
-  "source_sha256": "6cf619ff91a4458663b735e3276dfa5ff408044856fcd46082d23823e04f06ff",
+  "source_sha256": "6aaaa842d47345c40e77fca00fed86e4fffe1db1e4365cff87a27e6f132aa237",
   "r59": {
     "entry": "rebuild_tank_r59.apply; fresh committed r58 only",
     "tank_driver": "Body_Tank_r59.json",
@@ -539,5 +541,16 @@
     "supersedes": "r47 tank crown/side control and cap placement; tank-side trim upper interface and obsolete seat cut",
     "acceptance": "NOT_PASSED; reference-derived construction, no measured or calibrated 1:1 certification"
   },
-  "model_sha256": "6cf619ff91a4458663b735e3276dfa5ff408044856fcd46082d23823e04f06ff"
+  "model_sha256": "6aaaa842d47345c40e77fca00fed86e4fffe1db1e4365cff87a27e6f132aa237",
+  "r60": {
+    "entry": "refine_tank_r60.apply; fresh committed r59 only",
+    "tank_driver": "Body_Tank_r60.json",
+    "trim_driver": "Body_TankSideTrim_r59.json",
+    "changed": [
+      "Body_Tank",
+      "Tool_TankR47SurfaceNormals"
+    ],
+    "supersedes": "r59 shoulder round-over and rear upper volume only; filler placement and trim source retained",
+    "acceptance": "NOT_PASSED; reference-derived construction, no measured or calibrated 1:1 certification"
+  }
 }

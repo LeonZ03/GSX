@@ -6,7 +6,7 @@ from mathutils.bvhtree import BVHTree
 from audit_fuel_cap_r38 import one_sided_boundary_contact
 V=Path(__file__).resolve().parents[1]
 
-def run(s):
+def run(s,revision='r59'):
     dg=bpy.context.evaluated_depsgraph_get();cache={};quality={}
     names=['Body_Tank','Body_TankSideTrim','Seat_Rider','Body_SeatSide','Body_SideFairing','Cockpit_InnerPanel','Body_NoseAssembly','Body_BellyPan']
     names += [o.name for o in s.objects if o.name.startswith('FuelCap') and not o.hide_render]
@@ -62,8 +62,8 @@ def run(s):
     for p in ring:
         q,n,j,d=cache['Body_Tank'][2].find_nearest(p);ring_to_wall.append(d*1000)
     mounts['FuelCap_Gasket/FuelCap']=len(seal_tree.overlap(cache['FuelCap'][2]))
-    report={'revision':'r59','quality':quality,'surface_crossing_candidates':crossing,'intentional_cap_mount_candidates':mounts,'crown_samples_mm':crown,'crown_peak_mm':max(crown,key=lambda p:p[1]),'cap_normal':list(normal),'cap_forward_tilt_deg':math.degrees(math.atan2(normal.y,normal.z)),'gasket_rim_to_uncut_land_mm':{'count':len(seat),'min':min(seat) if seat else None,'max':max(seat) if seat else None,'mean':sum(seat)/len(seat) if seat else None},'gasket_rim_to_recess_wall_mm':{'min':min(ring_to_wall),'max':max(ring_to_wall)},'tank_trim_joint':joint,'acceptance':'NOT_PASSED; static construction checks, no dimensional or calibrated photo likeness certification'}
+    report={'revision':revision,'quality':quality,'surface_crossing_candidates':crossing,'intentional_cap_mount_candidates':mounts,'crown_samples_mm':crown,'crown_peak_mm':max(crown,key=lambda p:p[1]),'cap_normal':list(normal),'cap_forward_tilt_deg':math.degrees(math.atan2(normal.y,normal.z)),'gasket_rim_to_uncut_land_mm':{'count':len(seat),'min':min(seat) if seat else None,'max':max(seat) if seat else None,'mean':sum(seat)/len(seat) if seat else None},'gasket_rim_to_recess_wall_mm':{'min':min(ring_to_wall),'max':max(ring_to_wall)},'tank_trim_joint':joint,'acceptance':'NOT_PASSED; static construction checks, no dimensional or calibrated photo likeness certification'}
     from repair_head_seam_r58 import seam_probe
     head=seam_probe(s)
     report['preserved_head_seam']={k:v for k,v in head.items() if k!='samples'}
-    (V/'qa/r59_geometry.json').write_text(json.dumps(report,indent=2));return report
+    (V/'qa'/f'{revision}_geometry.json').write_text(json.dumps(report,indent=2));return report

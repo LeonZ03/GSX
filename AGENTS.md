@@ -1,3 +1,16 @@
+## 当前 r60：油箱肩线圆顺与后部补形（覆盖历史状态）
+
+唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 018698b13b5a84b746e15b40603079115675f77d，Git blob 回读 SHA256 6aaaa842d47345c40e77fca00fed86e4fffe1db1e4365cff87a27e6f132aa237 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use、无子智能体。B/C 与形似仍 NOT_PASSED。
+
+- 用户指出肩线锋利、后部略凹。拉开肩线两侧支撑点间距，弱化纵向肩脊与前斜面分界折痕，保留空间分区而形成较宽圆弧高光；后段上部加连续补量，使靠坐垫方向更饱满。共 92 控制点、30 折痕边调整，仍为 378 点半体，未靠增加面数。
+- 后段最大向上构造补量 8 mm，非实测误差；下部控制列 10–17 保持。只改 Body_Tank 和共享网格的 Tool_TankR47SurfaceNormals；1201 个其他对象/相机源几何及变换签名保持。盖口/饰板源沿用 r59，实时接口随油箱求值。
+- 18 相关对象开放边/非流形/零面积/未解释自交均 0；盖圈 2 组原始边界接触单列。12 组指定非配合交叉 0；胶圈与凹槽/盖圈接触 825/786。盖口倾角仍约 7.91°，饰板接边最大见证距离约 4.03 mm，车头侧缝最大约 2.812 mm。这是局部模型诊断，不是全车或实测精度验收。
+- 新开 r59 严格重放已查看候选，逐值比报告与控制导出后保存。回读 2 修改源/1201 保护源签名一致；9 张保存源图与候选逐像素 RGB 一致，渲染未改变源文件。局部完整几何审计来自严格一致候选，未冒充保存后全量重跑。
+- 正式九视图 renders/tank_r60/r60_*.png；对照 renders/r60_tank_before_after.jpg，总览 r60_tank_review.jpg。增加接近用户截图方向的 context_feedback 检查视角，但并非精确标定。尚未达到油箱或全车 1:1，不进入最终材质/4K/导出。
+- 入口 refine_tank_r60.apply 仅接受新打开的已提交 r59，当前 r60 禁止重复运行。当前油箱控制 Body_Tank_r60.json，供体共享同版；饰板 Body_TankSideTrim_r59.json，其余依 manifest。保留现行座垫/接缝依赖，渲染缓存严禁保存。
+- 只确认磁盘文件更新，未声称刷新用户已打开窗口。模型/参考/渲染/QA 仅本地，无推送。详情 reviews/r60_tank_roundover.md，保存与归档核对 qa/r60_*。
+
+---
 ## 当前 r59：油箱冠部、斜向折面与盖口倾角（覆盖历史状态）
 
 唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 3325d9413f50cca777939ae784f101ced5b144a1，Git blob 回读 SHA256 6cf619ff91a4458663b735e3276dfa5ff408044856fcd46082d23823e04f06ff 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use、无子智能体。B/C 与形似仍 NOT_PASSED。
