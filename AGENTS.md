@@ -1,3 +1,18 @@
+## 当前 r58：车头下缘与侧包围接缝修正（覆盖历史状态）
+
+唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 09b625abd1e3acca1f12fd55650687dfd84b3254，已回读 Git blob 验证 SHA256 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use、无子智能体。B/C 与形似仍 NOT_PASSED。
+
+- 用户低角度指出侧翼下方接边不顺。定位到 r57 侧包围前端不足、原始控制边与实际求值边错位；相交为零不能证明没有断缝。重新看本地 0003、0011、0012 接边，并按实际车头下缘重贴侧包围。
+- 仅 Body_SideFairing 源控制/修改器调整。前端延伸至车头尖端下方，后段接边贴齐；上沿到下侧壁连续过渡。候选中发现的扇形面片痕迹通过连续曲率整理消除，前端短竖台阶改为三次曲线回接轮拱。保留中心前叉开口，未横向封死。
+- 现行控制 Body_SideFairing_r58.json 是右侧 3969 点、3840 四边面，并保留实时 Mirror、过渡 Subsurf、实体壁厚及邻面避让。不能再按旧 77 点/11×7 网格解释或重放。保留 Tool_R49NoseJoint、Tool_R49TrimJoint、Tool_R50FairingJoint 的依赖。
+- 两侧 y=280–870 mm、5 mm 间隔 238 个接边采样：最大最近距离约 131.16→2.812 mm，平均约 1.629 mm。另查接边下方 5 mm 的 222 条横向射线，覆盖遗漏 0。这些是建模内部数值，不是实车实测公差；中心前叉开口及全转向/悬挂行程不在此检查内。
+- 55 相关对象开放边/非流形/零面积均 0；54 个未解释自交 0。Body_TankSideTrim 仍有 36 组与 r54 指纹一致的既有自交候选，未修复、未算通过。27 组指定非配合交叉 0（含侧包围与前轮/挡泥板/前叉），36 组指定安装接触均存在。
+- 保存前严格重放对比候选报告及控制导出；保存后 1 个修改源、1202 个保护源签名一致，238 个实际接边采样与候选逐值一致。完整几何审计来自严格一致候选，未冒充保存后重新全量审计。qa/r58_save_status.json 为 complete，源 SHA256 07e93c85ce14a82c679316a33ef58a62c3bec1228af3762981d38514d9874964。
+- 正式八视图来自保存源：renders/seam_r58/r58_*.png；对照 renders/r58_seam_before_after.jpg，总览 renders/r58_seam_review.jpg。检查相机不等于参考相机精确标定；局部接缝修正不代表全角度 1:1。不进入最终材质/4K/导出。
+- 入口 repair_head_seam_r58.apply() 只接受新打开的 r57；当前 r58 禁止重复运行。唯一源为当前 blend，其他控制依 manifest；完整历史链独立重放仍未认证。详见 reviews/r58_head_seam.md。
+- 交互式 MCP 127.0.0.1:9876 本轮仍未连接；只确认磁盘原文件更新，不能声称已刷新用户打开的 Blender 窗口。源/QA/模型/参考/含照对照均仅本地，不推送。
+
+---
 ## 当前 r57：车头侧面与斜侧面优化（覆盖历史状态）
 
 唯一源 reconstruction_v2/model_history/GSX250R.blend；本地模型提交 7321f4d967f85e9eb6511f6d0992fd806e15da5c，已回读 Git blob 验证 SHA256 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use、无子智能体。用户仍要求聚焦车头，本轮修正侧翼体积和空间折线；形似与 B/C 仍 NOT_PASSED。

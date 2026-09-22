@@ -1,5 +1,5 @@
 {
-  "revision": "r57",
+  "revision": "r58",
   "status": "NOT_PASSED",
   "files": {
     "assembly_r45.json": "aea44ff17d08cd984cdbd91e114a7cfa9ebb88019d66225d313da00b56688c9e",
@@ -233,10 +233,11 @@
     "Indicator_Stem_R_r57.json": "b52cb78184cd12630b668fc0550cdd1f3637b86e7feaa36fa6824b53779e0ebf",
     "Tool_R53NoseCage_r57.json": "e224d1fa263ce3997ce539e1f3b7b9570ed313d31bced006c231932bb5839abb",
     "Tool_R53PositionOpening_L_r57.json": "a28d1d2e46753be0703433095a33ac6273e8d821885ca3c2dceadd568417eaca",
-    "Tool_R53PositionOpening_R_r57.json": "a8a318c2a801ed0031a223f91cb8f1ad2631cab2396061438342bfa5c3520c38"
+    "Tool_R53PositionOpening_R_r57.json": "a8a318c2a801ed0031a223f91cb8f1ad2631cab2396061438342bfa5c3520c38",
+    "Body_SideFairing_r58.json": "096b02e339537e9f17b7ba3bb5aebb948bc97a32b3bd3bc49992bbb6021ab4cd"
   },
-  "replay": "Fresh committed r56 -> rebuild_head_side_r57.apply; full candidate review then exact replay and saved-source readback. Update model_local_commit after local Git archival; never save render caches.",
-  "model_local_commit": "7321f4d967f85e9eb6511f6d0992fd806e15da5c",
+  "replay": "Fresh committed r57 -> repair_head_seam_r58.apply; full candidate review then exact replay and saved-source readback. Update model_local_commit after local Git archival; never save render caches.",
+  "model_local_commit": "09b625abd1e3acca1f12fd55650687dfd84b3254",
   "superseded": {
     "assembly_r45.json": "Frame, plate carrier, headlamp, windscreen and front shell records additionally superseded by r47; not a full current assembly.",
     "Body_Tank.json": "Use tank_r47_control.json; r46 tank shape is obsolete.",
@@ -465,5 +466,16 @@
     ],
     "supersedes": "r56 cheek and return boundaries, side-fairing upper interface, mask outer boundary and front indicator placement; main optical and upper-cowl geometry retained",
     "acceptance": "NOT_PASSED; no measured or calibrated 1:1 certification"
-  }
+  },
+  "r58": {
+    "entry": "repair_head_seam_r58.apply; fresh committed r57 only",
+    "fairing_driver": "Body_SideFairing_r58.json",
+    "changed": [
+      "Body_SideFairing"
+    ],
+    "supersedes": "r57 side-fairing upper edge and front termination; retained head shell, optical parts, windscreen and accessory source geometry",
+    "acceptance": "NOT_PASSED; no measured or calibrated 1:1 certification",
+    "model_local_commit": "09b625abd1e3acca1f12fd55650687dfd84b3254"
+  },
+  "source_sha256": "07e93c85ce14a82c679316a33ef58a62c3bec1228af3762981d38514d9874964"
 }
