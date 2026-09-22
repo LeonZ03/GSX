@@ -1,0 +1,35 @@
+{
+  "name": "Tool_R61SeatSideJoint",
+  "revision": "r61",
+  "type": "MESH",
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "vertices_mm": [],
+  "faces": [],
+  "creases": null,
+  "materials": []
+}
