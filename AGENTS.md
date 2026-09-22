@@ -1,3 +1,18 @@
+## 当前 r62：圈选外板叠片、接缝及散热口修复（覆盖历史状态）
+
+唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 cc11102ae39cb5f6c3257b7ac86dbee21bdc09fd，Git blob 回读 SHA256 dcdda2987fe4d91d67352c3fe1099fe1a54375f54701fdce12a91bc3467a9721 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use。形似与 B/C 仍 NOT_PASSED。
+
+- 发现 Body_UpperCowling、Body_CowlingSide、Body_UpperSideCowl 三个退役壳体 hide_render=True 却仍在视口显示，形成用户截图里的尖片叠层。三者现在同时禁用视口/渲染，保留历史网格；当前前罩只由 Tool_R53NoseCage 驱动。此前渲染检查没有覆盖视口显示问题。
+- 饰板下前折返内收，移除侧包围 R50_AdjacentPanelFit 差集，消除板面割痕；Tool_R49TrimJoint 作为其他对象的实时依赖仍保留。车头主体及其现行侧缝保持。
+- 降低座侧上沿局部突峰；三角侧盖现为 8×25 连续控制，其上沿按求值座侧下缘排列，撤掉旧相切差集；尖端以 0.6 mm 体积整理并保留左右两主体。下包围改为 10×7 控制，随侧板底沿回折，两端收束，撤掉旧台阶长板。
+- 散热器实心盒改窄边框，散热芯和背板共用 15° 倾角；侧包围开口加宽并向后下方延伸。尺寸/倾角均是构造推定，不是实测。芯片/背板与框接触另列，不计作非配合穿插。
+- 64 个相关可见几何对象开放边、非流形、零面积和未解释自交为 0；所列 23 组非配合表面交叉为 0。视口可见而渲染隐藏的网格/曲线为 0；车头侧缝最大约 2.803 mm。均属局部静态检查，不代表全车或制造公差。
+- 新开 r61 严格重放已查看候选，报告与控制导出一致后保存；回读 56 个修改源和 1157 个保护源签名一致（含曲线控制、几何变换和显示标记）。七张保存源图与候选逐像素 RGB 一致。完整局部拓扑审计来自严格一致候选，未冒充保存后全量重跑。
+- 正式图 renders/panels_r62/r62_*.png；对照 renders/r62_before_after.jpg、局部总览 r62_panel_review.jpg、参考对照 r62_reference_review.jpg。镜头未精确标定；侧包围曲率/分区、座侧接边等仍有参考差异，不称 1:1，不进入材质/4K/最终导出。
+- 入口 repair_panels_r62.apply 只接受新开的已提交 r61，当前 r62 禁止重复运行；现行控制 *_r62.json 与 manifest 配套。渲染缓存严禁保存。详情 reviews/r62_panel_cleanup.md。
+- 启用 1 个只读参考复核子任务，请求 gpt-5.6-luna / medium（显式指定），实际配置工具未回传。主智能体完成建模、纠错及验收。仅确认磁盘源更新，未声称刷新用户已打开的 Blender 窗口。资料、模型、渲染、QA 仅本地，无推送。
+
+---
 ## 当前 r61：五处参考造型与侧包围覆盖（覆盖历史状态）
 
 唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 c44e77da91bf49b26dfd42729b9b07ae55b720bf，Git blob 回读 SHA256 78877414ea278a34352523d58b144f08e28c73e103a98fd5673005b2ce02b384 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use。形似与 B/C 仍 NOT_PASSED。
