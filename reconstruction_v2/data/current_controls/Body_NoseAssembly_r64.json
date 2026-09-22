@@ -1,0 +1,37 @@
+{
+  "name": "Body_NoseAssembly",
+  "revision": "r64",
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "vertices_mm": [],
+  "faces": [],
+  "creases": null,
+  "materials": [
+    "MAT_Gray_shell.001"
+  ],
+  "parameters": {}
+}

@@ -1,3 +1,18 @@
+## 当前 r64：以 IMG 实车为准重建侧板结构（优先于以下历史）
+
+唯一源 reconstruction_v2/model_history/GSX250R.blend；本地模型提交 dacbb01040f0bc72719bb75186abedea4a470f4c，提交回读 SHA256 已一致。本机 Blender 5.2.2 LTS，经 Blender MCP CLI 修改和保存。未使用 Computer Use，未推送。
+
+- 依据62/63/69/70实拍重建主侧板后上薄尖、发动机敞露后缘和腹底；恢复S饰板、狭长凹槽、独立灰黑回折与油箱下内侧覆盖的分层。69是历史无现款护杠照片，现有护杠保留。
+- 主板源改为固定YZ轮廓的单值曲面，避免旧Coons跨凹角折叠；不再有r58_u/v，禁止旧3969点入口覆写。保留镜像、薄壳、前罩邻面依赖与安装通道。构造采样、壳厚、间隙非实测。最终插值采用cotangent FEM和面积Poisson，双场收敛；经细分后原三角波纹已明显消除。
+- 前罩只联动下侧接口；中央灯组、油箱本体、座垫、轮组、护杠、牌架源未修改。新增Body_SideUpperReturn和Body_TankUnderCowl需连同侧板维护。所有渲染缓存只在一次性进程中使用，不保存。
+- 局部检查104个对象、81组非配合面；最终开放边、非流形、零面积、未解释自交和指定邻面交叉为0；左右各主侧件数量另查。不是全车或实物形似通过。
+- 保存后重读核对14个变更对象、1205个受保护源签名，并重渲染8个检查视图，RGB与最终候选一致。
+- B/C仍NOT_PASSED：相机62/63仍为旧候选、69 provisional，未重新标定或通过全轮廓、两个独立角度精度。主板上部平直度、后尖/回折与S饰板比例、前下肢和腹底厚度仍待精修；前罩整体比例、隐藏深度与发动机旧简化仍有限制。
+- 从已提交r63运行rebuild_owner_panels_r64.apply，拒绝对r64重复执行。细节见reviews/r64_owner_panels.md、本地qa/r64_geometry.json、r64_integration.json。对照图renders/r64_before_after.jpg与r64_owner_photo62/63/69.jpg。
+- 本轮2个子任务显式请求gpt-6-astra/high；实际运行配置工具未独立回传。主线程完成Blender集成、候选取舍、看图、保存与提交。
+
+---
+
 ## 当前 r63：撤销错误切孔、重接侧板与牌架（覆盖历史状态）
 
 唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 7f042aa2175459d4f7f8bebea33a9d1c14fe06f1，Git blob 回读 SHA256 87457cecf03c8e3a80ceb488313de51b6bf4dfc494c4df920ed204b7ca41781f 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use。B/C 与形似仍 NOT_PASSED。

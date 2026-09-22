@@ -1,5 +1,5 @@
 {
-  "revision": "r63",
+  "revision": "r64",
   "status": "NOT_PASSED",
   "files": {
     "assembly_r45.json": "aea44ff17d08cd984cdbd91e114a7cfa9ebb88019d66225d313da00b56688c9e",
@@ -413,10 +413,24 @@
     "LicensePlate_RootEar_L_r63.json": "6533d0804e005ad7e2042c13cee8f8df09d0bb7ac5160ef314b27369df9b526d",
     "LicensePlate_RootEar_R_r63.json": "acc2da0576eaf04e2db649f5eb6e97efeee018d55cb75a8b2eeb4c28d734de29",
     "Reflector_Rear_r63.json": "188851b83ce3188ca19d7f685be87ac4c26a34ee4f83a8cb09510d22404a86b7",
-    "Reflector_Rear_Housing_r63.json": "e632ed86b691a9a18e634d0f73b81798630cd9a3f0e092321411c5d671e18720"
+    "Reflector_Rear_Housing_r63.json": "e632ed86b691a9a18e634d0f73b81798630cd9a3f0e092321411c5d671e18720",
+    "Body_BellyPan_r64.json": "dd487d77619205f352040112832c038ac957f3ddc2201acf1d14623c6146ec6c",
+    "Body_NoseAssembly_r64.json": "e87be5ffa19ae7ef834354abe98382953733f7c2f6996adef6bbb240bbed857a",
+    "Body_SeatSide_r64.json": "342810e0226e760f603b6c57c7a223ad29063a3d152b171ea497221cff0f1054",
+    "Body_SideFairing_r64.json": "963d9904e1f499ddc0e03ca1a4ec7c1005f50d18d2a750db0b7c6fd8cc311636",
+    "Body_SideIntakeInner_L_r64.json": "82e8f8f0e3f75574e51b688654bd10a6f9524cd65d404e75f62cd69b9caa0d36",
+    "Body_SideIntakeInner_R_r64.json": "1eda5b8e29d314e259e0e19ca20cbe4058e21ed0998bc784b996d51f0773a53f",
+    "Body_SideUpperReturn_r64.json": "a88c7977cc24deb63024aa522f7fbd5ffded3c31ecbf42a5e9fd1b251a854b28",
+    "Body_TankSideTrim_r64.json": "70ccc9bdf30f11e0234b1bc67019994385cafaf1cb120709c72613ec5d8960fd",
+    "Body_TankUnderCowl_r64.json": "9729e256f156a3c083e8ffadc66509ba0e9e4943217915351034fa0f50fed1cc",
+    "Tool_R53NoseCage_r64.json": "e679ea9e6784a2674ea3593dae7c2496df423b2cf24af9517c451df482d8f208",
+    "Tool_R64Passage_GuardMount_Lower_L_r64.json": "77b69028a2d1549712b9b0ef124d5b8ce84ff7bc3b63acba4bb5a97c764d1fb5",
+    "Tool_R64Passage_GuardMount_Lower_R_r64.json": "f902cf95d52ca873068b632bfe2a122460fc7947fbd832bc6550c8a6e2dbf909",
+    "Tool_R64Passage_GuardMount_Upper_L_r64.json": "db3bd498959aaf2f3e843ee64e55cd51680889583719f727cc2b4b27a36013e8",
+    "Tool_R64Passage_GuardMount_Upper_R_r64.json": "b80ab4b8c841a5bc270a13d9f1bff4f1b9183b2a75268122e3a980e8f8489171"
   },
-  "replay": "Fresh committed r62 -> rebuild_panels_carrier_r63.apply; exact reviewed replay and saved-source readback; never save review caches.",
-  "model_local_commit": "7f042aa2175459d4f7f8bebea33a9d1c14fe06f1",
+  "replay": "Fresh r63 -> rebuild_owner_panels_r64.apply; reviewed exact replay; source is authoritative; never save render caches",
+  "model_local_commit": "dacbb01040f0bc72719bb75186abedea4a470f4c",
   "superseded": {
     "assembly_r45.json": "Frame, plate carrier, headlamp, windscreen and front shell records additionally superseded by r47; not a full current assembly.",
     "Body_Tank.json": "Use tank_r47_control.json; r46 tank shape is obsolete.",
@@ -656,7 +670,7 @@
     "acceptance": "NOT_PASSED; no measured or calibrated 1:1 certification",
     "model_local_commit": "09b625abd1e3acca1f12fd55650687dfd84b3254"
   },
-  "source_sha256": "87457cecf03c8e3a80ceb488313de51b6bf4dfc494c4df920ed204b7ca41781f",
+  "source_sha256": "c9873379461174e7e374d5adad0a85a65fd6defa68085b1327205eea36e012c4",
   "r59": {
     "entry": "rebuild_tank_r59.apply; fresh committed r58 only",
     "tank_driver": "Body_Tank_r59.json",
@@ -692,7 +706,7 @@
     "supersedes": "r47 tank crown/side control and cap placement; tank-side trim upper interface and obsolete seat cut",
     "acceptance": "NOT_PASSED; reference-derived construction, no measured or calibrated 1:1 certification"
   },
-  "model_sha256": "87457cecf03c8e3a80ceb488313de51b6bf4dfc494c4df920ed204b7ca41781f",
+  "model_sha256": "c9873379461174e7e374d5adad0a85a65fd6defa68085b1327205eea36e012c4",
   "r60": {
     "entry": "refine_tank_r60.apply; fresh committed r59 only",
     "tank_driver": "Body_Tank_r60.json",
@@ -887,5 +901,26 @@
     "authoritative": "model_history/GSX250R.blend",
     "supersedes": "Remove the false side-panel through-hole, restore upper rear coverage and shared seams, rebuild a short downward-sloping tail-mounted carrier with a side round reflector. All reference dimensions remain estimates.",
     "acceptance": "NOT_PASSED; construction estimates, not measured or calibrated 1:1 certification"
+  },
+  "r64": {
+    "entry": "rebuild_owner_panels_r64.apply; fresh r63 only",
+    "changed": [
+      "Body_BellyPan",
+      "Body_NoseAssembly",
+      "Body_SeatSide",
+      "Body_SideFairing",
+      "Body_SideIntakeInner_L",
+      "Body_SideIntakeInner_R",
+      "Body_SideUpperReturn",
+      "Body_TankSideTrim",
+      "Body_TankUnderCowl",
+      "Tool_R53NoseCage",
+      "Tool_R64Passage_GuardMount_Lower_L",
+      "Tool_R64Passage_GuardMount_Lower_R",
+      "Tool_R64Passage_GuardMount_Upper_L",
+      "Tool_R64Passage_GuardMount_Upper_R"
+    ],
+    "authoritative": "model_history/GSX250R.blend",
+    "basis": "Owner IMG62/63/69/70; real panel boundary, S trim, recessed channel and independent upper return. Shape remains estimated; B/C NOT_PASSED."
   }
 }
