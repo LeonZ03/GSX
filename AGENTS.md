@@ -1,3 +1,17 @@
+## 当前 r63：撤销错误切孔、重接侧板与牌架（覆盖历史状态）
+
+唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 7f042aa2175459d4f7f8bebea33a9d1c14fe06f1，Git blob 回读 SHA256 87457cecf03c8e3a80ceb488313de51b6bf4dfc494c4df920ed204b7ca41781f 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use。B/C 与形似仍 NOT_PASSED。
+
+- 用户明确否定 r62 大洞及牌架。主智能体实际查看 3d 0003/0004/0011/0012 与 official_turntable_23。此前在侧板中额外钻椭圆孔的方向错误；已移除 R61_RadiatorSideAperture，Tool_R61FairingVent 仅作为隐藏退役控制保留，不能重新启用。
+- 主侧板上段后缘改为与三角侧盖相接，消除圆盖上方大面积错误缺口；下段以现有左右发动机圆盖投影包络回收，保留实际应外露的圆盖。按横截面重新分配控制点并整理横向弧面，避免后缘前推造成反折/方槽。三角侧盖后上段延伸至实际座侧下缘，修复旧控制末端过早结束形成的白缝。座侧板新增 R63_SharedMainPanelBoundary，使用现有实时 Tool_R50FairingJoint（1 mm 构造偏移）形成共同接边。
+- 牌架根耳按当前尾罩实际底面定位，长横臂改连续向后下方延伸的承托臂；重建牌板/灯/横梁，后转向灯整体联动保留灯片接合；按给定后视图改成侧置圆反光板。板尺寸、18° 倾角和隐藏构造深度均为参考推定，非实测。
+- 56 个相关对象开放边、非流形、零面积及未解释自交为 0；62 组指定非配合表面无交叉。新增检查包括发动机外盖、后轮避让、牌架安装链以及两侧共 12 个圈选区域覆盖射线。安装接触另列；不得称全车装配或实车形似通过。
+- 从新开 r62 严格重放已查看候选，比对报告和控制导出后保存；回读 30 个修改源、1183 个保护源签名一致，十张保存源图与候选逐像素 RGB 一致。完整局部几何审计来自严格一致候选，不冒充保存后全量重跑。
+- 正式图 renders/panels_r63/r63_*.png；对照 r63_before_after.jpg，局部图 r63_panel_carrier_review.jpg，参考对照 r63_reference_review.jpg。相机未精确标定，仍有曲率/分区差异；不称 1:1，不进入最终材质/4K/导出。
+- 入口 rebuild_panels_carrier_r63.apply 仅接受新打开的已提交 r62，当前 r63 禁止重复执行。保留现行动态接缝依赖，渲染缓存严禁保存。详细记录 reviews/r63_panels_carrier.md；控制及 manifest 同步更新。
+- 1 个子任务请求 gpt-5.6-luna / medium（显式指定），实际配置未回传；其图像读取失败，仅用于脚本复核，主智能体完成实际看图与全部建模检查。仅确认磁盘源更新，未声称已刷新用户打开窗口。素材、模型、QA、图像仅本地，无推送。
+
+---
 ## 当前 r62：圈选外板叠片、接缝及散热口修复（覆盖历史状态）
 
 唯一源 reconstruction_v2/model_history/GSX250R.blend；模型本地提交 cc11102ae39cb5f6c3257b7ac86dbee21bdc09fd，Git blob 回读 SHA256 dcdda2987fe4d91d67352c3fe1099fe1a54375f54701fdce12a91bc3467a9721 与保存源一致。Blender 5.2.2 LTS / MCP CLI；无 Computer Use。形似与 B/C 仍 NOT_PASSED。
