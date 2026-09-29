@@ -1,0 +1,633 @@
+{
+  "name": "Rearset_R",
+  "revision": "r65",
+  "type": "MESH",
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hide_render": false,
+  "hide_viewport": false,
+  "hide_get": false,
+  "modifiers": [
+    {
+      "name": "Cast_Edge_Radius",
+      "type": "BEVEL",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "width": 0.0017999999690800905,
+      "width_pct": 0.0017999999690800905,
+      "segments": 3,
+      "affect": "EDGES",
+      "limit_method": "ANGLE",
+      "edge_weight": "bevel_weight_edge",
+      "vertex_weight": "bevel_weight_vert",
+      "angle_limit": 0.5235987901687622,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "use_clamp_overlap": true,
+      "offset_type": "OFFSET",
+      "profile_type": "SUPERELLIPSE",
+      "profile": 0.5,
+      "material": -1,
+      "loop_slide": true,
+      "mark_seam": false,
+      "mark_sharp": false,
+      "harden_normals": false,
+      "face_strength_mode": "FSTR_NONE",
+      "miter_outer": "MITER_SHARP",
+      "miter_inner": "MITER_SHARP",
+      "spread": 0.10000000149011612,
+      "custom_profile": {
+        "rna_type": "CurveProfile",
+        "preset": "LINE",
+        "use_clip": true,
+        "use_sample_straight_edges": false,
+        "use_sample_even_lengths": false,
+        "points": [
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              1.0,
+              0.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          },
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              0.0,
+              1.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          }
+        ]
+      },
+      "vmesh_method": "ADJ",
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Opening_Tool_Rearset_Slot_R",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_Rearset_Slot_R",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Opening_Tool_Rearset_Hole_R_upper",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_Rearset_Hole_R_upper",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Opening_Tool_Rearset_Hole_R_lower",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_Rearset_Hole_R_lower",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Opening_Tool_Rearset_Hole_R_heel_top",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_Rearset_Hole_R_heel_top",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Opening_Tool_Rearset_Hole_R_heel_bottom",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_Rearset_Hole_R_heel_bottom",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Join_Boolean_Seams",
+      "type": "WELD",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "mode": "ALL",
+      "merge_threshold": 1.9999999949504854e-06,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "loose_edges": false,
+      "custom_inputs": {}
+    },
+    {
+      "name": "R65_resolve_cast_boolean_seam",
+      "type": "REMESH",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "mode": "VOXEL",
+      "scale": 0.8999999761581421,
+      "threshold": 1.0,
+      "octree_depth": 4,
+      "sharpness": 1.0,
+      "voxel_size": 0.00044999999227002263,
+      "adaptivity": 0.0,
+      "use_remove_disconnected": true,
+      "use_smooth_shade": true,
+      "custom_inputs": {}
+    },
+    {
+      "name": "R65_cast_finish",
+      "type": "SMOOTH",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "factor": 0.10000000149011612,
+      "iterations": 2,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "custom_inputs": {}
+    }
+  ],
+  "source_signature": "1d66e4d662a8e5c35538903e2d92b355609fbe7757fd9113be417201a0d6384f",
+  "vertices_mm": [
+    [
+      163.43151032924652,
+      -306.9048821926117,
+      498.1626272201538
+    ],
+    [
+      163.46821188926697,
+      -295.20049691200256,
+      500.87970495224
+    ],
+    [
+      161.19828820228577,
+      -216.9446051120758,
+      469.18439865112305
+    ],
+    [
+      160.5878472328186,
+      -202.5338113307953,
+      458.8126540184021
+    ],
+    [
+      159.1850221157074,
+      -191.35072827339172,
+      428.22110652923584
+    ],
+    [
+      156.64170682430267,
+      -174.45021867752075,
+      391.78571105003357
+    ],
+    [
+      151.65619552135468,
+      -131.62028789520264,
+      341.9995307922363
+    ],
+    [
+      150.13697743415833,
+      -124.68527257442474,
+      321.68668508529663
+    ],
+    [
+      149.30696785449982,
+      -126.34897232055664,
+      308.727890253067
+    ],
+    [
+      150.27852356433868,
+      -188.8504922389984,
+      306.7874312400818
+    ],
+    [
+      149.55198764801025,
+      -210.8612209558487,
+      292.69540309906006
+    ],
+    [
+      150.12511610984802,
+      -229.6840399503708,
+      297.30573296546936
+    ],
+    [
+      151.32737159729004,
+      -238.19109797477722,
+      311.8618130683899
+    ],
+    [
+      155.88678419589996,
+      -234.4989776611328,
+      365.2409017086029
+    ],
+    [
+      156.30339086055756,
+      -270.74405550956726,
+      374.47065114974976
+    ],
+    [
+      156.23733401298523,
+      -288.18637132644653,
+      376.1846423149109
+    ],
+    [
+      158.97223353385925,
+      -296.3000237941742,
+      421.1670458316803
+    ],
+    [
+      171.4315116405487,
+      -306.9048821926117,
+      498.1626272201538
+    ],
+    [
+      171.46821320056915,
+      -295.20049691200256,
+      500.87970495224
+    ],
+    [
+      169.19828951358795,
+      -216.9446051120758,
+      469.18439865112305
+    ],
+    [
+      168.5878485441208,
+      -202.5338113307953,
+      458.8126540184021
+    ],
+    [
+      167.18502342700958,
+      -191.35072827339172,
+      428.22110652923584
+    ],
+    [
+      164.64170813560486,
+      -174.45021867752075,
+      391.78571105003357
+    ],
+    [
+      159.65619683265686,
+      -131.62028789520264,
+      341.9995307922363
+    ],
+    [
+      158.13696384429932,
+      -124.68527257442474,
+      321.68668508529663
+    ],
+    [
+      157.306969165802,
+      -126.34897232055664,
+      308.727890253067
+    ],
+    [
+      158.27852487564087,
+      -188.8504922389984,
+      306.7874312400818
+    ],
+    [
+      157.55198895931244,
+      -210.8612209558487,
+      292.69540309906006
+    ],
+    [
+      158.1251174211502,
+      -229.6840399503708,
+      297.30573296546936
+    ],
+    [
+      159.32737290859222,
+      -238.19109797477722,
+      311.8618130683899
+    ],
+    [
+      163.88680040836334,
+      -234.4989776611328,
+      365.2409017086029
+    ],
+    [
+      164.30339217185974,
+      -270.74405550956726,
+      374.47065114974976
+    ],
+    [
+      164.23732042312622,
+      -288.18637132644653,
+      376.1846423149109
+    ],
+    [
+      166.97223484516144,
+      -296.3000237941742,
+      421.1670458316803
+    ]
+  ],
+  "faces": [
+    [
+      16,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      17,
+      33,
+      32,
+      31,
+      30,
+      29,
+      28,
+      27,
+      26,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18
+    ],
+    [
+      0,
+      17,
+      18,
+      1
+    ],
+    [
+      1,
+      18,
+      19,
+      2
+    ],
+    [
+      2,
+      19,
+      20,
+      3
+    ],
+    [
+      3,
+      20,
+      21,
+      4
+    ],
+    [
+      4,
+      21,
+      22,
+      5
+    ],
+    [
+      5,
+      22,
+      23,
+      6
+    ],
+    [
+      6,
+      23,
+      24,
+      7
+    ],
+    [
+      7,
+      24,
+      25,
+      8
+    ],
+    [
+      8,
+      25,
+      26,
+      9
+    ],
+    [
+      9,
+      26,
+      27,
+      10
+    ],
+    [
+      10,
+      27,
+      28,
+      11
+    ],
+    [
+      11,
+      28,
+      29,
+      12
+    ],
+    [
+      12,
+      29,
+      30,
+      13
+    ],
+    [
+      13,
+      30,
+      31,
+      14
+    ],
+    [
+      14,
+      31,
+      32,
+      15
+    ],
+    [
+      15,
+      32,
+      33,
+      16
+    ],
+    [
+      16,
+      33,
+      17,
+      0
+    ]
+  ],
+  "smooth": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "material_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "attributes": {},
+  "materials": [
+    "MAT_Aluminium_Brushed.003"
+  ]
+}

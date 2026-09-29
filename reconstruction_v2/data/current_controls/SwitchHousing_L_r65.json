@@ -1,0 +1,217 @@
+{
+  "name": "SwitchHousing_L",
+  "revision": "r65",
+  "type": "MESH",
+  "matrix_world": [
+    [
+      0.9271838665008545,
+      -0.37460657954216003,
+      0.0,
+      -0.2014400064945221
+    ],
+    [
+      0.37460657954216003,
+      0.9271838665008545,
+      0.0,
+      0.39194002747535706
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.923740029335022
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hide_render": false,
+  "hide_viewport": false,
+  "hide_get": false,
+  "modifiers": [
+    {
+      "name": "Edge radii",
+      "type": "BEVEL",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "width": 0.006000000052154064,
+      "width_pct": 0.006000000052154064,
+      "segments": 4,
+      "affect": "EDGES",
+      "limit_method": "ANGLE",
+      "edge_weight": "bevel_weight_edge",
+      "vertex_weight": "bevel_weight_vert",
+      "angle_limit": 0.5235987901687622,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "use_clamp_overlap": true,
+      "offset_type": "OFFSET",
+      "profile_type": "SUPERELLIPSE",
+      "profile": 0.5,
+      "material": -1,
+      "loop_slide": true,
+      "mark_seam": false,
+      "mark_sharp": false,
+      "harden_normals": false,
+      "face_strength_mode": "FSTR_NONE",
+      "miter_outer": "MITER_SHARP",
+      "miter_inner": "MITER_SHARP",
+      "spread": 0.10000000149011612,
+      "custom_profile": {
+        "rna_type": "CurveProfile",
+        "preset": "LINE",
+        "use_clip": true,
+        "use_sample_straight_edges": false,
+        "use_sample_even_lengths": false,
+        "points": [
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              1.0,
+              0.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          },
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              0.0,
+              1.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          }
+        ]
+      },
+      "vmesh_method": "ADJ",
+      "custom_inputs": {}
+    },
+    {
+      "name": "Surface normals",
+      "type": "WEIGHTED_NORMAL",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "weight": 50,
+      "mode": "FACE_AREA",
+      "thresh": 0.009999999776482582,
+      "keep_sharp": true,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "use_face_influence": false,
+      "custom_inputs": {}
+    }
+  ],
+  "source_signature": "1d216af8e3997718306e6c777101df4a98d3ed727cee8ff69e8e14b85985161a",
+  "vertices_mm": [
+    [
+      -17.767980694770813,
+      -21.689504384994507,
+      -23.500025272369385
+    ],
+    [
+      -19.5000022649765,
+      -23.49996566772461,
+      23.50008487701416
+    ],
+    [
+      -17.441481351852417,
+      21.41859382390976,
+      -23.500025272369385
+    ],
+    [
+      -19.499987363815308,
+      23.50001037120819,
+      23.50008487701416
+    ],
+    [
+      17.441466450691223,
+      -21.418578922748566,
+      -23.500025272369385
+    ],
+    [
+      19.5000022649765,
+      -23.499995470046997,
+      23.50008487701416
+    ],
+    [
+      17.767995595932007,
+      21.68954163789749,
+      -23.500025272369385
+    ],
+    [
+      19.500017166137695,
+      23.50004017353058,
+      23.50008487701416
+    ]
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      7,
+      6
+    ],
+    [
+      6,
+      7,
+      5,
+      4
+    ],
+    [
+      4,
+      5,
+      1,
+      0
+    ],
+    [
+      2,
+      6,
+      4,
+      0
+    ],
+    [
+      7,
+      3,
+      1,
+      5
+    ]
+  ],
+  "smooth": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "material_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "attributes": {},
+  "materials": [
+    "MAT_Gray_trim.001"
+  ]
+}

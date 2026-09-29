@@ -1,0 +1,259 @@
+{
+  "name": "Caliper_Rear_R65AxleBracket",
+  "revision": "r65",
+  "type": "MESH",
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hide_render": false,
+  "hide_viewport": false,
+  "hide_get": false,
+  "modifiers": [
+    {
+      "name": "R65_cast_edge_radius",
+      "type": "BEVEL",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "width": 0.0020000000949949026,
+      "width_pct": 0.0020000000949949026,
+      "segments": 3,
+      "affect": "EDGES",
+      "limit_method": "ANGLE",
+      "edge_weight": "bevel_weight_edge",
+      "vertex_weight": "bevel_weight_vert",
+      "angle_limit": 0.5235987901687622,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "use_clamp_overlap": true,
+      "offset_type": "OFFSET",
+      "profile_type": "SUPERELLIPSE",
+      "profile": 0.5,
+      "material": -1,
+      "loop_slide": true,
+      "mark_seam": false,
+      "mark_sharp": false,
+      "harden_normals": false,
+      "face_strength_mode": "FSTR_NONE",
+      "miter_outer": "MITER_SHARP",
+      "miter_inner": "MITER_SHARP",
+      "spread": 0.10000000149011612,
+      "custom_profile": {
+        "rna_type": "CurveProfile",
+        "preset": "LINE",
+        "use_clip": true,
+        "use_sample_straight_edges": false,
+        "use_sample_even_lengths": false,
+        "points": [
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              1.0,
+              0.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          },
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              0.0,
+              1.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          }
+        ]
+      },
+      "vmesh_method": "ADJ",
+      "custom_inputs": {}
+    }
+  ],
+  "source_signature": "c4bcce8b7bdffa21ce1ca38a2af9bbc531cff4b2bba4f4e0d159194181c0b932",
+  "vertices_mm": [
+    [
+      106.00000619888306,
+      -728.0000448226929,
+      307.90001153945923
+    ],
+    [
+      106.00000619888306,
+      -706.000030040741,
+      299.89999532699585
+    ],
+    [
+      106.00000619888306,
+      -672.0000505447388,
+      342.90000796318054
+    ],
+    [
+      106.00000619888306,
+      -666.0000085830688,
+      391.9000029563904
+    ],
+    [
+      106.00000619888306,
+      -689.0000104904175,
+      411.90001368522644
+    ],
+    [
+      106.00000619888306,
+      -710.0000381469727,
+      393.9000070095062
+    ],
+    [
+      106.00000619888306,
+      -703.000009059906,
+      352.8999984264374
+    ],
+    [
+      119.00000274181366,
+      -728.0000448226929,
+      307.90001153945923
+    ],
+    [
+      119.00000274181366,
+      -706.000030040741,
+      299.89999532699585
+    ],
+    [
+      119.00000274181366,
+      -672.0000505447388,
+      342.90000796318054
+    ],
+    [
+      119.00000274181366,
+      -666.0000085830688,
+      391.9000029563904
+    ],
+    [
+      119.00000274181366,
+      -689.0000104904175,
+      411.90001368522644
+    ],
+    [
+      119.00000274181366,
+      -710.0000381469727,
+      393.9000070095062
+    ],
+    [
+      119.00000274181366,
+      -703.000009059906,
+      352.8999984264374
+    ]
+  ],
+  "faces": [
+    [
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    [
+      0,
+      1,
+      8,
+      7
+    ],
+    [
+      1,
+      2,
+      9,
+      8
+    ],
+    [
+      2,
+      3,
+      10,
+      9
+    ],
+    [
+      3,
+      4,
+      11,
+      10
+    ],
+    [
+      4,
+      5,
+      12,
+      11
+    ],
+    [
+      5,
+      6,
+      13,
+      12
+    ],
+    [
+      6,
+      0,
+      7,
+      13
+    ]
+  ],
+  "smooth": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "material_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "attributes": {},
+  "materials": [
+    "MAT_Engine_Graphite.003"
+  ]
+}

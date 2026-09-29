@@ -1,0 +1,199 @@
+{
+  "name": "PhoneMount_Jaw_RUpper",
+  "revision": "r65",
+  "type": "MESH",
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hide_render": false,
+  "hide_viewport": false,
+  "hide_get": false,
+  "modifiers": [
+    {
+      "name": "Casting_edge_radius",
+      "type": "BEVEL",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "width": 0.0020000000949949026,
+      "width_pct": 0.0020000000949949026,
+      "segments": 3,
+      "affect": "EDGES",
+      "limit_method": "ANGLE",
+      "edge_weight": "bevel_weight_edge",
+      "vertex_weight": "bevel_weight_vert",
+      "angle_limit": 0.5235987901687622,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "use_clamp_overlap": true,
+      "offset_type": "OFFSET",
+      "profile_type": "SUPERELLIPSE",
+      "profile": 0.5,
+      "material": -1,
+      "loop_slide": true,
+      "mark_seam": false,
+      "mark_sharp": false,
+      "harden_normals": false,
+      "face_strength_mode": "FSTR_NONE",
+      "miter_outer": "MITER_SHARP",
+      "miter_inner": "MITER_SHARP",
+      "spread": 0.10000000149011612,
+      "custom_profile": {
+        "rna_type": "CurveProfile",
+        "preset": "LINE",
+        "use_clip": true,
+        "use_sample_straight_edges": false,
+        "use_sample_even_lengths": false,
+        "points": [
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              1.0,
+              0.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          },
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              0.0,
+              1.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          }
+        ]
+      },
+      "vmesh_method": "ADJ",
+      "custom_inputs": {}
+    }
+  ],
+  "source_signature": "b41eae2bb0950e7e86ad4f9834542813f5a0843b9b6e08d69d400447641a7698",
+  "vertices_mm": [
+    [
+      -147.800013422966,
+      425.80917477607727,
+      1039.29603099823
+    ],
+    [
+      -132.9200118780136,
+      425.80917477607727,
+      1039.29603099823
+    ],
+    [
+      -132.9200118780136,
+      434.4342052936554,
+      1066.7219161987305
+    ],
+    [
+      -147.800013422966,
+      434.4342052936554,
+      1066.7219161987305
+    ],
+    [
+      -147.800013422966,
+      409.5922112464905,
+      1044.396162033081
+    ],
+    [
+      -132.9200118780136,
+      409.5922112464905,
+      1044.396162033081
+    ],
+    [
+      -132.9200118780136,
+      418.2172417640686,
+      1071.8220472335815
+    ],
+    [
+      -147.800013422966,
+      418.2172417640686,
+      1071.8220472335815
+    ]
+  ],
+  "faces": [
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      5,
+      4
+    ],
+    [
+      1,
+      2,
+      6,
+      5
+    ],
+    [
+      2,
+      3,
+      7,
+      6
+    ],
+    [
+      3,
+      0,
+      4,
+      7
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ]
+  ],
+  "smooth": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "material_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "attributes": {},
+  "materials": [
+    "MAT_Gray_trim.001"
+  ]
+}

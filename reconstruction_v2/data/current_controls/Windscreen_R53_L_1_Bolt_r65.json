@@ -1,0 +1,239 @@
+{
+  "name": "Windscreen_R53_L_1_Bolt",
+  "revision": "r65",
+  "type": "MESH",
+  "matrix_world": [
+    [
+      -0.9201829433441162,
+      0.31758996844291687,
+      -0.22891031205654144,
+      -0.11800822615623474
+    ],
+    [
+      -0.39148861169815063,
+      -0.7464863657951355,
+      0.538047194480896,
+      0.6422712206840515
+    ],
+    [
+      -3.169050444284949e-08,
+      0.5847176313400269,
+      0.8112369179725647,
+      1.0156924724578857
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hide_render": false,
+  "hide_viewport": false,
+  "hide_get": false,
+  "modifiers": [
+    {
+      "name": "Edge radii",
+      "type": "BEVEL",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "width": 0.0002500000118743628,
+      "width_pct": 0.0002500000118743628,
+      "segments": 3,
+      "affect": "EDGES",
+      "limit_method": "ANGLE",
+      "edge_weight": "bevel_weight_edge",
+      "vertex_weight": "bevel_weight_vert",
+      "angle_limit": 0.5235987901687622,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "use_clamp_overlap": true,
+      "offset_type": "OFFSET",
+      "profile_type": "SUPERELLIPSE",
+      "profile": 0.5,
+      "material": -1,
+      "loop_slide": true,
+      "mark_seam": false,
+      "mark_sharp": false,
+      "harden_normals": false,
+      "face_strength_mode": "FSTR_NONE",
+      "miter_outer": "MITER_SHARP",
+      "miter_inner": "MITER_SHARP",
+      "spread": 0.10000000149011612,
+      "custom_profile": {
+        "rna_type": "CurveProfile",
+        "preset": "LINE",
+        "use_clip": true,
+        "use_sample_straight_edges": false,
+        "use_sample_even_lengths": false,
+        "points": [
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              1.0,
+              0.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          },
+          {
+            "rna_type": "CurveProfilePoint",
+            "location": [
+              0.0,
+              1.0
+            ],
+            "handle_type_1": "AUTO",
+            "handle_type_2": "AUTO"
+          }
+        ]
+      },
+      "vmesh_method": "ADJ",
+      "custom_inputs": {}
+    }
+  ],
+  "source_signature": "cb2a68946ca69480970911b0dc30d12c06efd643d8020587383beea31f877897",
+  "vertices_mm": [
+    [
+      0.0,
+      3.599999938160181,
+      -1.0000000474974513
+    ],
+    [
+      0.0,
+      3.599999938160181,
+      1.0000000474974513
+    ],
+    [
+      3.11769125983119,
+      1.7999999690800905,
+      -1.0000000474974513
+    ],
+    [
+      3.11769125983119,
+      1.7999999690800905,
+      1.0000000474974513
+    ],
+    [
+      3.11769125983119,
+      -1.7999999690800905,
+      -1.0000000474974513
+    ],
+    [
+      3.11769125983119,
+      -1.7999999690800905,
+      1.0000000474974513
+    ],
+    [
+      0.0,
+      -3.599999938160181,
+      -1.0000000474974513
+    ],
+    [
+      0.0,
+      -3.599999938160181,
+      1.0000000474974513
+    ],
+    [
+      -3.11769125983119,
+      -1.7999999690800905,
+      -1.0000000474974513
+    ],
+    [
+      -3.11769125983119,
+      -1.7999999690800905,
+      1.0000000474974513
+    ],
+    [
+      -3.11769125983119,
+      1.7999999690800905,
+      -1.0000000474974513
+    ],
+    [
+      -3.11769125983119,
+      1.7999999690800905,
+      1.0000000474974513
+    ]
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      5,
+      4
+    ],
+    [
+      4,
+      5,
+      7,
+      6
+    ],
+    [
+      6,
+      7,
+      9,
+      8
+    ],
+    [
+      3,
+      1,
+      11,
+      9,
+      7,
+      5
+    ],
+    [
+      8,
+      9,
+      11,
+      10
+    ],
+    [
+      10,
+      11,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+    ]
+  ],
+  "smooth": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "material_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "attributes": {},
+  "materials": [
+    "MAT_Gray_Reflector_R48"
+  ]
+}

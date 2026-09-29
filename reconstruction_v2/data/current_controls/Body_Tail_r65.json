@@ -1,0 +1,792 @@
+{
+  "name": "Body_Tail",
+  "revision": "r65",
+  "type": "MESH",
+  "matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hide_render": false,
+  "hide_viewport": false,
+  "hide_get": false,
+  "modifiers": [
+    {
+      "name": "Symmetry_X",
+      "type": "MIRROR",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "use_axis": [
+        true,
+        false,
+        false
+      ],
+      "use_bisect_axis": [
+        false,
+        false,
+        false
+      ],
+      "use_bisect_flip_axis": [
+        false,
+        false,
+        false
+      ],
+      "use_clip": true,
+      "use_mirror_vertex_groups": true,
+      "use_mirror_merge": true,
+      "use_mirror_u": false,
+      "use_mirror_v": false,
+      "use_mirror_udim": false,
+      "mirror_offset_u": 0.0,
+      "mirror_offset_v": 0.0,
+      "offset_u": 0.0,
+      "offset_v": 0.0,
+      "merge_threshold": 9.999999747378752e-05,
+      "bisect_threshold": 0.0010000000474974513,
+      "mirror_object": null,
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Subdivision",
+      "type": "SUBSURF",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "uv_smooth": "PRESERVE_BOUNDARIES",
+      "quality": 3,
+      "boundary_smooth": "ALL",
+      "subdivision_type": "CATMULL_CLARK",
+      "levels": 4,
+      "render_levels": 4,
+      "show_only_control_edges": true,
+      "use_creases": true,
+      "use_custom_normals": false,
+      "use_limit_surface": true,
+      "use_adaptive_subdivision": false,
+      "adaptive_space": "PIXEL",
+      "adaptive_pixel_size": 1.0,
+      "adaptive_object_edge_length": 0.009999999776482582,
+      "open_adaptive_subdivision_panel": false,
+      "open_advanced_panel": false,
+      "custom_inputs": {}
+    },
+    {
+      "name": "Shell_Thickness",
+      "type": "SOLIDIFY",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "solidify_mode": "EXTRUDE",
+      "thickness": 0.003000000026077032,
+      "thickness_clamp": 0.0,
+      "use_thickness_angle_clamp": false,
+      "thickness_vertex_group": 0.0,
+      "offset": -1.0,
+      "edge_crease_inner": 0.0,
+      "edge_crease_outer": 0.0,
+      "edge_crease_rim": 0.0,
+      "material_offset": 0,
+      "material_offset_rim": 0,
+      "vertex_group": "",
+      "shell_vertex_group": "",
+      "rim_vertex_group": "",
+      "use_rim": true,
+      "use_even_offset": false,
+      "use_quality_normals": false,
+      "invert_vertex_group": false,
+      "use_flat_faces": false,
+      "use_flip_normals": false,
+      "use_rim_only": false,
+      "nonmanifold_thickness_mode": "CONSTRAINTS",
+      "nonmanifold_boundary_mode": "NONE",
+      "nonmanifold_merge_threshold": 9.999999747378752e-05,
+      "bevel_convex": 0.0,
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Tool_TaillightAperture",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_TaillightAperture",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Tool_TailFrameClearance_L",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_TailFrameClearance_L",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Tool_TailFrameClearance_R",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_TailFrameClearance_R",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Editable_Seat_Pillion_Clearance",
+      "type": "BOOLEAN",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "object": {
+        "id": "Tool_PillionClearance",
+        "type": "Object"
+      },
+      "collection": null,
+      "operation": "DIFFERENCE",
+      "operand_type": "OBJECT",
+      "double_threshold": 9.999999974752427e-07,
+      "solver": "EXACT",
+      "use_self": false,
+      "use_hole_tolerant": false,
+      "material_mode": "INDEX",
+      "debug_options": [],
+      "custom_inputs": {}
+    },
+    {
+      "name": "Interface_numerical_weld",
+      "type": "WELD",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "mode": "ALL",
+      "merge_threshold": 1.9999999949504854e-06,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "loose_edges": false,
+      "custom_inputs": {}
+    },
+    {
+      "name": "R61_ContinuousJointVolume",
+      "type": "REMESH",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "mode": "VOXEL",
+      "scale": 0.8999999761581421,
+      "threshold": 1.0,
+      "octree_depth": 4,
+      "sharpness": 1.0,
+      "voxel_size": 0.0006500000017695129,
+      "adaptivity": 0.0,
+      "use_remove_disconnected": true,
+      "use_smooth_shade": true,
+      "custom_inputs": {}
+    },
+    {
+      "name": "R61_JointRelax",
+      "type": "SMOOTH",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": false,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "factor": 0.3499999940395355,
+      "iterations": 7,
+      "vertex_group": "",
+      "invert_vertex_group": false,
+      "custom_inputs": {}
+    },
+    {
+      "name": "R61_RetainPrincipalSidePanels",
+      "type": "NODES",
+      "show_viewport": true,
+      "show_render": true,
+      "show_in_editmode": true,
+      "show_on_cage": false,
+      "use_pin_to_last": false,
+      "use_apply_on_spline": false,
+      "node_group": {
+        "id": "R61_PrimaryPanels.002",
+        "type": "GeometryNodeTree"
+      },
+      "bake_directory": "",
+      "bake_target": "PACKED",
+      "bakes": [],
+      "panels": [],
+      "show_group_selector": true,
+      "show_manage_panel": true,
+      "node_warnings": [],
+      "open_output_attributes_panel": false,
+      "open_manage_panel": false,
+      "open_bake_panel": false,
+      "open_named_attributes_panel": false,
+      "open_bake_data_blocks_panel": false,
+      "open_warnings_panel": true,
+      "properties": {
+        "rna_type": "GeometryNodesModifierInterface",
+        "inputs": {
+          "rna_type": "GeometryNodesInterfaceInputs",
+          "name": "",
+          "Socket_0": {
+            "rna_type": "Socket_0",
+            "name": "",
+            "type": "FALLBACK"
+          }
+        },
+        "outputs": {
+          "rna_type": "GeometryNodesInterfaceOutputs",
+          "name": ""
+        },
+        "panels": {
+          "rna_type": "GeometryNodesInterfacePanels",
+          "name": ""
+        }
+      },
+      "custom_inputs": {}
+    }
+  ],
+  "source_signature": "9de40fbc39702450ccbca020bc6a3b118c24ebff0bd531273ba9f914ebe514f1",
+  "vertices_mm": [
+    [
+      0.0,
+      -903.3789038658142,
+      993.0738210678101
+    ],
+    [
+      10.944000445306301,
+      -903.1389355659485,
+      993.6908483505249
+    ],
+    [
+      14.400000683963299,
+      -903.2620191574097,
+      983.5715293884277
+    ],
+    [
+      16.380002722144127,
+      -903.2633900642395,
+      978.5715341567993
+    ],
+    [
+      12.960000894963741,
+      -903.4048318862915,
+      973.5693335533142
+    ],
+    [
+      0.0,
+      -903.60426902771,
+      972.5661873817444
+    ],
+    [
+      0.0,
+      -888.0338072776794,
+      997.2069263458252
+    ],
+    [
+      35.53000092506409,
+      -887.3062133789062,
+      999.0817308425903
+    ],
+    [
+      47.05600440502167,
+      -887.2711062431335,
+      977.76198387146
+    ],
+    [
+      48.97000640630722,
+      -887.5105977058411,
+      965.6398296356201
+    ],
+    [
+      38.339998573064804,
+      -887.7739906311035,
+      955.9070467948914
+    ],
+    [
+      0.0,
+      -888.4323835372925,
+      956.7035436630249
+    ],
+    [
+      0.0,
+      -827.0652294158936,
+      988.2646799087524
+    ],
+    [
+      70.72559744119644,
+      -825.8253931999207,
+      991.6476011276245
+    ],
+    [
+      94.37600523233414,
+      -825.6109356880188,
+      970.293402671814
+    ],
+    [
+      85.89000254869461,
+      -826.0130882263184,
+      926.7606139183044
+    ],
+    [
+      66.38000160455704,
+      -826.4020681381226,
+      915.6050086021423
+    ],
+    [
+      0.0,
+      -827.5424838066101,
+      913.8869643211365
+    ],
+    [
+      0.0,
+      -719.4437384605408,
+      959.0988159179688
+    ],
+    [
+      99.56000000238419,
+      -717.9800271987915,
+      963.6022448539734
+    ],
+    [
+      133.00001621246338,
+      -717.6666855812073,
+      942.3041343688965
+    ],
+    [
+      113.21000754833221,
+      -718.2620167732239,
+      858.4728837013245
+    ],
+    [
+      87.3200073838234,
+      -718.6985611915588,
+      846.418559551239
+    ],
+    [
+      0.0,
+      -720.0483679771423,
+      842.9664969444275
+    ],
+    [
+      0.0,
+      -609.1979742050171,
+      883.1107020378113
+    ],
+    [
+      110.96000671386719,
+      -607.7767610549927,
+      888.1919384002686
+    ],
+    [
+      147.30001986026764,
+      -607.4508428573608,
+      867.4188256263733
+    ],
+    [
+      128.9599984884262,
+      -608.0618500709534,
+      779.9131870269775
+    ],
+    [
+      100.57000815868378,
+      -608.4774732589722,
+      768.3989405632019
+    ],
+    [
+      0.0,
+      -609.7891330718994,
+      765.0567293167114
+    ],
+    [
+      0.0,
+      -493.59363317489624,
+      801.3307452201843
+    ],
+    [
+      120.84000557661057,
+      -492.2884702682495,
+      806.9646954536438
+    ],
+    [
+      144.00000870227814,
+      -491.97104573249817,
+      792.9694056510925
+    ],
+    [
+      139.00001347064972,
+      -492.4660325050354,
+      730.9616804122925
+    ],
+    [
+      110.00000685453415,
+      -492.84401535987854,
+      717.9557681083679
+    ],
+    [
+      0.0,
+      -494.05190348625183,
+      706.1758041381836
+    ]
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      7,
+      6
+    ],
+    [
+      1,
+      2,
+      8,
+      7
+    ],
+    [
+      2,
+      3,
+      9,
+      8
+    ],
+    [
+      3,
+      4,
+      10,
+      9
+    ],
+    [
+      4,
+      5,
+      11,
+      10
+    ],
+    [
+      6,
+      7,
+      13,
+      12
+    ],
+    [
+      7,
+      8,
+      14,
+      13
+    ],
+    [
+      8,
+      9,
+      15,
+      14
+    ],
+    [
+      9,
+      10,
+      16,
+      15
+    ],
+    [
+      10,
+      11,
+      17,
+      16
+    ],
+    [
+      12,
+      13,
+      19,
+      18
+    ],
+    [
+      13,
+      14,
+      20,
+      19
+    ],
+    [
+      14,
+      15,
+      21,
+      20
+    ],
+    [
+      15,
+      16,
+      22,
+      21
+    ],
+    [
+      16,
+      17,
+      23,
+      22
+    ],
+    [
+      18,
+      19,
+      25,
+      24
+    ],
+    [
+      19,
+      20,
+      26,
+      25
+    ],
+    [
+      20,
+      21,
+      27,
+      26
+    ],
+    [
+      21,
+      22,
+      28,
+      27
+    ],
+    [
+      22,
+      23,
+      29,
+      28
+    ],
+    [
+      24,
+      25,
+      31,
+      30
+    ],
+    [
+      25,
+      26,
+      32,
+      31
+    ],
+    [
+      26,
+      27,
+      33,
+      32
+    ],
+    [
+      27,
+      28,
+      34,
+      33
+    ],
+    [
+      28,
+      29,
+      35,
+      34
+    ]
+  ],
+  "smooth": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "material_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "attributes": {
+    "crease_edge": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.41999998688697815,
+      0.0,
+      0.0,
+      0.30000001192092896,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.41999998688697815,
+      0.0,
+      0.30000001192092896,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.41999998688697815,
+      0.0,
+      0.30000001192092896,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.41999998688697815,
+      0.0,
+      0.30000001192092896,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4000000059604645,
+      0.0,
+      0.30000001192092896,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "materials": [
+    "MAT_Gray_shell.001"
+  ]
+}
