@@ -1,0 +1,88 @@
+{
+  "status": "NOT_ACCEPTED",
+  "date_local": "2026-10-23",
+  "candidate": "E",
+  "all_candidates_rejected": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "source_revision": "r65",
+  "source_model_commit": "555deab2b6d6c3df681f56d3addbf3688cb267e2",
+  "source_sha256_before": "e2d9c1c9f3fcd96db106a5eeb22abe64067f7f7c90f6717524ea425945c72c50",
+  "source_sha256_after": "e2d9c1c9f3fcd96db106a5eeb22abe64067f7f7c90f6717524ea425945c72c50",
+  "source_saved": false,
+  "production_controls_promoted": false,
+  "scope": "Specified visible pilot and immediate neighbours; no all-vehicle or motion claim",
+  "object_count": 16,
+  "pair_count": 16,
+  "object_failures": {
+    "Body_NoseAssembly": {
+      "nonmanifold": 1,
+      "zero_area": 0,
+      "self_unresolved": 27
+    },
+    "Body_SideIntakeInner_L": {
+      "nonmanifold": 0,
+      "zero_area": 198,
+      "self_unresolved": 0
+    },
+    "Body_SideIntakeInner_R": {
+      "nonmanifold": 0,
+      "zero_area": 186,
+      "self_unresolved": 0
+    }
+  },
+  "unresolved_raw_triangle_pair_intersections": {
+    "Body_SideFairing/Body_TankSideTrim": 904,
+    "Body_SideFairing/Body_SideUpperReturn": 1068
+  },
+  "count_caveat": "Triangle pairs are not counts of distinct physical defects. Focused static audit only.",
+  "visual_failures": [
+    "Periodic ripples at cowl interface",
+    "Thin cutout-like fins and wrong channel section",
+    "S-trim occlusion and adjacent interfaces remain wrong",
+    "Views 62/63/69 and close inspection did not converge"
+  ],
+  "evidence": {
+    "r66_design.json": {
+      "sha256": "5a0045fa5d5032e977461903500ee35a9eac6cef615cdde013ef5deda21aa163",
+      "source_path": "reconstruction_v2\\qa\\r66_design.json"
+    },
+    "r66_inspect.json": {
+      "sha256": "3a8c146165fe5b5f83ff3d66b61ba715e1ed091860ffa58662be4cf3fe393abb",
+      "source_path": "reconstruction_v2\\qa\\r66_inspect.json"
+    },
+    "r66_geometry.json": {
+      "sha256": "24c8935a9a57b8965e69bbb1b47eb2d44d31db4a670eed022ba5600b9eec3d43",
+      "source_path": "reconstruction_v2\\qa\\r66_geometry.json"
+    },
+    "r66_candidate_status.json": {
+      "sha256": "ad4d012eea5a36b75c09a7f697c26aad1acdedad4e0a67cc4f41d7f3d72c8c1f",
+      "source_path": "reconstruction_v2\\qa\\r66_candidate_status.json"
+    },
+    "r66_camera_baseline.json": {
+      "sha256": "52a839c0e76c71f3ad2618db7b56d48229646d68a19849245c1884dbfe20fd04",
+      "source_path": "reconstruction_v2\\qa\\r66_camera_baseline.json"
+    },
+    "r66_spike_diagnosis.json": {
+      "sha256": "d4437c13fe369c409c2bbf3c2cd57e485e356df0f9071f629ad4aaaf30b185a6",
+      "source_path": "reconstruction_v2\\qa\\r66_spike_diagnosis.json"
+    }
+  },
+  "progress_file_is_evidence": false,
+  "images_local_only": "reconstruction_v2/renders/candidate_r66e/",
+  "requested_agents": [
+    {
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "model": "gpt-6-luna",
+      "reasoning": "medium"
+    }
+  ],
+  "actual_runtime_config_independently_returned": false
+}

@@ -1,0 +1,3 @@
+# Preserve exact diagnostic snapshot bytes referenced by SHA256 in status.json.
+r66_*.json -text whitespace=cr-at-eol
+status.json text eol=lf

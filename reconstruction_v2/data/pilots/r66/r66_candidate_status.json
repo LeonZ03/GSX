@@ -1,0 +1,21 @@
+{
+  "images": {
+    "nose_oblique": "D:\\Work\\gadgets\\GSX\\reconstruction_v2\\renders\\candidate_r66e\\nose_oblique.png",
+    "right_side": "D:\\Work\\gadgets\\GSX\\reconstruction_v2\\renders\\candidate_r66e\\right_side.png",
+    "head_join": "D:\\Work\\gadgets\\GSX\\reconstruction_v2\\renders\\candidate_r66e\\head_join.png",
+    "photo62": "D:\\Work\\gadgets\\GSX\\reconstruction_v2\\renders\\candidate_r66e\\photo62.png",
+    "photo63": "D:\\Work\\gadgets\\GSX\\reconstruction_v2\\renders\\candidate_r66e\\photo63.png",
+    "photo69": "D:\\Work\\gadgets\\GSX\\reconstruction_v2\\renders\\candidate_r66e\\photo69.png"
+  },
+  "changed": [
+    "Body_NoseAssembly",
+    "Body_SideFairing",
+    "Body_SideIntakeInner_L",
+    "Body_SideIntakeInner_R",
+    "Body_SideUpperReturn",
+    "Body_TankSideTrim",
+    "Body_TankUnderCowl",
+    "Tool_R53NoseCage"
+  ],
+  "source_unchanged": true
+}

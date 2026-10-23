@@ -1,0 +1,26 @@
+{
+  "62": {
+    "status": "r05_locked_joint_candidate_not_metric_certified",
+    "recomputed_constraint_rms_px": 0.8720878864073466,
+    "constraint_max_px": 2.1410078826400403,
+    "reported_original_rms_px": 0.8720878864073466,
+    "camera_changed": false,
+    "scope": "wheel conic plus weighted axle residuals and steer prior; NOT exterior shape error"
+  },
+  "63": {
+    "status": "r05_locked_joint_candidate_not_metric_certified",
+    "recomputed_constraint_rms_px": 1.1311024083169046,
+    "constraint_max_px": 6.039703428443715,
+    "reported_original_rms_px": 1.1311024083169046,
+    "camera_changed": false,
+    "scope": "wheel conic plus weighted axle residuals and steer prior; NOT exterior shape error"
+  },
+  "69": {
+    "status": "provisional_raked_axis_candidate",
+    "recomputed_constraint_rms_px": 0.3947616242564991,
+    "constraint_max_px": 0.9856830889741249,
+    "reported_original_rms_px": 0.3947616242564991,
+    "camera_changed": false,
+    "scope": "wheel conic plus weighted axle residuals and steer prior; NOT exterior shape error"
+  }
+}
