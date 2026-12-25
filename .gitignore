@@ -25,3 +25,7 @@ reconstruction_v2/model_history/
 
 # User-provided commercial preview references, local only
 references/3d/
+
+# Generated graphics and raised registration outlines stay local.
+reconstruction_v2/assets/livery_r67/
+reconstruction_v2/data/current_controls/R70_Print_*.json

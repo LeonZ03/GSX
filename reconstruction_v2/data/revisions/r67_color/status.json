@@ -1,0 +1,243 @@
+{
+  "revision": "r67",
+  "date_local": "2026-11-21",
+  "model": {
+    "model_commit": "e6369805621a6a426e64eded7e99f200d0d8c844",
+    "source_sha256": "6001e55c8997dac41e893c2bde570d1caf472b50e3e7d1c50f6cc68e660636a5",
+    "git_blob_sha256_matches": true
+  },
+  "geometry_revision": "r65",
+  "color_coverage_status": "APPLIED_ALL_OBJECT_LEVEL_VISIBLE_GEOMETRY",
+  "livery_exact_match_status": "NOT_PASSED",
+  "readback": {
+    "revision": "r67",
+    "source_sha256": "6001e55c8997dac41e893c2bde570d1caf472b50e3e7d1c50f6cc68e660636a5",
+    "geometry_source_objects_verified": 1257,
+    "material_slot_owners_verified": 1245,
+    "visible_colored": 1128,
+    "geometry_unchanged": true,
+    "tank_shared_source": true,
+    "missing_packed_images": [],
+    "packed_images": 24,
+    "saved_materials_verified": true,
+    "scope": "Source geometry/transforms/modifier parameters and materials; no new full-vehicle geometry or pixel-accuracy certification.",
+    "source_unchanged_by_readback": true
+  },
+  "final_images": {
+    "front_right": {
+      "path": "reconstruction_v2/renders/color_r67/front_right.png",
+      "sha256": "8f02404b6620294b8cfb66ef18664356381353d332979238f1f93ebe810ad10b"
+    },
+    "front_left": {
+      "path": "reconstruction_v2/renders/color_r67/front_left.png",
+      "sha256": "72fb80c0dd17325fa26417a92da178e9262af21fce7eaab5661ab083e1c81459"
+    },
+    "rear_right": {
+      "path": "reconstruction_v2/renders/color_r67/rear_right.png",
+      "sha256": "e046502ddc7f0b9ab144ad67e3ef85f076c4cf9d7f4c666481fee66d19be50fa"
+    }
+  },
+  "assets": {
+    ".gitattributes": {
+      "sha256": "16bcd8d651f7d2ed9dccc88745d654f613a69ce34f1049095c1912fbd685a9a2",
+      "hash_basis": "raw bytes"
+    },
+    "dashboard_brand.png": {
+      "sha256": "c15ecdf9afb7a9aaa322c4ec13caefe2247d500605741e6e85d4432c0f4ad473",
+      "hash_basis": "raw bytes"
+    },
+    "dashboard_brand.svg": {
+      "sha256": "f7b7d3ee6c837febb4982fb5f15dd6e2101dd66adf46fa1ebff02dffb27cdefa",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "engine_brand.png": {
+      "sha256": "43c6a65763fabf3b3c6befe177ba8cae028c4c113dfa9945ee1d4076e721f9b2",
+      "hash_basis": "raw bytes"
+    },
+    "engine_brand.svg": {
+      "sha256": "538d0076d8bd41a280b4da92b0a863b3470fe616eba71acfe5b2aca640074097",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "lower_dark_L.png": {
+      "sha256": "6a658d36d574b9d55661a4917cba8b3341797f024297a0c85e33aa8774aa9283",
+      "hash_basis": "raw bytes"
+    },
+    "lower_dark_L.svg": {
+      "sha256": "3c46f640a272487b87c9cf8b73c50c54c14649857a2ff906a2e6d824d89bccfd",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "lower_dark_R.png": {
+      "sha256": "47c32a7381b53d58e034c3d7738548fb9b886773506109df4831e6b741a12dc3",
+      "hash_basis": "raw bytes"
+    },
+    "lower_dark_R.svg": {
+      "sha256": "582bde3e1f472f557910275c779cbc7c400181e9cc031ecb15aceccac92987c3",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "lower_white_R.png": {
+      "sha256": "87989788007abe04c42edb599422d885e926998c6500f4bf228c363dc97ff0e5",
+      "hash_basis": "raw bytes"
+    },
+    "lower_white_R.svg": {
+      "sha256": "e4840af313d45aaca55fbfbf0925edf22c74266d7393711a38a07be57edf5915",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "lower_yellow_R.png": {
+      "sha256": "1e2618d7caa0d8bcaacea425e56aac48cc336d0abc6d53bdba7f1ccada27d754",
+      "hash_basis": "raw bytes"
+    },
+    "lower_yellow_R.svg": {
+      "sha256": "1001c5d327fe91cf83b788ff278de938a2418c718a31fd0b8287c013e52537f7",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "main_L.png": {
+      "sha256": "04c7e2c77e7fc2088204261e295036d089ad12f51804545fc8509720c19fce90",
+      "hash_basis": "raw bytes"
+    },
+    "main_L.svg": {
+      "sha256": "09d478959eb20a4feeefcd8ceb31b4da1ab4a08ce9361c42f1bbf83211d78376",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "main_R.png": {
+      "sha256": "c443acf8d52d9bcb0dd6a0b3ef480a5d4e018ee52fdc13a2cbbd0fd4d10a9e72",
+      "hash_basis": "raw bytes"
+    },
+    "main_R.svg": {
+      "sha256": "a38f8fa170399c43ffb9ad4086176364e3eb01d8ff6089360b6a881e689bf0d6",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "manifest.json": {
+      "sha256": "607ad41f7056a3cfe3875b79b2e7296717ad707af103b96d42fdaa2f97e7ca33",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "motul.png": {
+      "sha256": "9ac6c295c602a48b345e835e1590df893663663fb671de894e96ad09a874a522",
+      "hash_basis": "raw bytes"
+    },
+    "motul.svg": {
+      "sha256": "8a9561c9051fb9eb8d9b7662a1db3386e02aebfc88b15c53a8a5b13f1b09d034",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "nose_yellow.png": {
+      "sha256": "1c91a21c0e41c81e6b140943059ca461ab262a89256103ddc71c401ff897a46c",
+      "hash_basis": "raw bytes"
+    },
+    "plate.png": {
+      "sha256": "614447303fb39ad03d37a9055a38993fd34d9c98f03f86cff5f67c005bdec742",
+      "hash_basis": "raw bytes"
+    },
+    "seat_L.png": {
+      "sha256": "befd2814de250af860526f694deeff7c9d5b4a9e7a9865537020b36fbc15184e",
+      "hash_basis": "raw bytes"
+    },
+    "seat_L.svg": {
+      "sha256": "bf587c8d6998d3b5ddcf77e6989aea3c8e2bcf9bd53f6ce4e661d147d14093d9",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "seat_R.png": {
+      "sha256": "5d6b815d3bb8a7b11f88485dc6ed723e5f82de49bcf084dc4d854cbe925534d1",
+      "hash_basis": "raw bytes"
+    },
+    "seat_R.svg": {
+      "sha256": "724723cd17d4b155c84c07d4434f27a4953d2db0411183b63beeb46fedcd9c04",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "suzuki_black.png": {
+      "sha256": "22fb9e5d6c81266e99798e5bf258cd34f6b16baeb2db79714a25a9a79a0443e4",
+      "hash_basis": "raw bytes"
+    },
+    "suzuki_black.svg": {
+      "sha256": "c0d35ff2dc46b23a228bc0b1b7b1eb7298fe62bb48db3c5c1ec8899f51d5b42b",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "suzuki_white.png": {
+      "sha256": "cc14cade02e6b530b06b9df51c549dee1bf21b624e58ab2044d3faada4651f7a",
+      "hash_basis": "raw bytes"
+    },
+    "suzuki_white.svg": {
+      "sha256": "65c5ad8963eb04131e28bff73bd75567e09c89a79553280f16b6c33bd7a139b9",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "tail_L.png": {
+      "sha256": "bf759af814b338f5f00739290e4050210ddeea95129b75899789c1a0c132a21f",
+      "hash_basis": "raw bytes"
+    },
+    "tail_L.svg": {
+      "sha256": "14e5a930a9a9ef8188f2ca1fac8807bc70d41c46aa024197abb3cd780cba468a",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "tail_R.png": {
+      "sha256": "19b1a20cf4e5e9d75256b656dac901bdea8774b63d5fd03cce02ceb3a5d05d5d",
+      "hash_basis": "raw bytes"
+    },
+    "tail_R.svg": {
+      "sha256": "7a144721f3c4d1ed482de3ef19bd8cede04676f33ad3bb1d77729d48d5cea502",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "tank_L.png": {
+      "sha256": "6e84f787e06ad8c7784391a05a3750facff377d5316ca973fa7abec292c58d52",
+      "hash_basis": "raw bytes"
+    },
+    "tank_L.svg": {
+      "sha256": "eb83fec1def24fe9497ee29820bfebe74fa28d72d4de3c2cba3372f772f5d9b5",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "tank_R.png": {
+      "sha256": "692bdb159c2f6dda084e393d8ac2fa2e04cd37ca1dda6239438bd2a6591e1345",
+      "hash_basis": "raw bytes"
+    },
+    "tank_R.svg": {
+      "sha256": "f207fab6f201c7cd550597c43e4f7f927a5e7c6108a54ec95aa2c4fd78bafcf3",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "tank_warning.png": {
+      "sha256": "222f3153a47f18bb265992db945302af955787e30097955dcbd518227f45211c",
+      "hash_basis": "raw bytes"
+    },
+    "tank_yellow_L.png": {
+      "sha256": "9836ff8324f773c019af2e3c29d3d0de0fa4837f57fb9b70005ce1b149bb4061",
+      "hash_basis": "raw bytes"
+    },
+    "tank_yellow_L.svg": {
+      "sha256": "cabaaca0783760b697815868434b03ac3c5f6bff7fb21d1f087ea46d66cc10d2",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "tank_yellow_R.png": {
+      "sha256": "e15c4e591231b469fb121514c2aada70df46b879401b26c028a430088d5c7ddf",
+      "hash_basis": "raw bytes"
+    },
+    "tank_yellow_R.svg": {
+      "sha256": "13ab3d456e5b6c4b05dfc809e710b29eacdb864938ae65319893bba2700888c0",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "trim_L.png": {
+      "sha256": "b025ae9c9d7ca5f66ff76d22f7fcc210ad084ba29d0c17a6ae5cc625d1a1d57a",
+      "hash_basis": "raw bytes"
+    },
+    "trim_L.svg": {
+      "sha256": "92e0fcb64ed931a96d47f5cba635323cf631330d8aa931111687f67339241d2f",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "trim_R.png": {
+      "sha256": "d7b6fd4b2c16a3947927ca500dc04bb33de33244954ce00744feb54889811b2d",
+      "hash_basis": "raw bytes"
+    },
+    "trim_R.svg": {
+      "sha256": "76a5ff7bcfdb17270b98f19d6513129865b39a1687cf3eb280ae8f77e06b406e",
+      "hash_basis": "LF-normalized UTF-8"
+    },
+    "windscreen_marks.png": {
+      "sha256": "4eaffa78d5b11988b1f801afde0492b190c6c740402bf1b679907e8bb032897e",
+      "hash_basis": "raw bytes"
+    }
+  },
+  "limits": [
+    "Existing r65 shape preserved",
+    "Photo camera calibration remains provisional",
+    "Some wordmarks, fine print and placements approximate",
+    "Rim visibility depends on existing tyre/rim fit",
+    "No full evaluated-geometry/motion audit or pixel-identity certification"
+  ],
+  "agents_spawned": 0,
+  "tools": "Installed Blender MCP CLI; no interactive-window edits; local only; no push"
+}

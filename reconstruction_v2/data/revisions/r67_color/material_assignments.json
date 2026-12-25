@@ -1,0 +1,3727 @@
+{
+  "Tool_R47Cage_Headlight_Lens": [
+    "COL_R67_ClearLens"
+  ],
+  "Tool_TankR47SurfaceNormals": [
+    "COL_R67_Livery_tank"
+  ],
+  "Tool_R47TankTrimClearance": [],
+  "Tool_SeatClearance": [
+    "COL_R67_Seat"
+  ],
+  "Tool_TankSeatClearance": [
+    "COL_R67_Rubber"
+  ],
+  "Tool_OutputSprocketClearance": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_OutputChainExit": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_SprocketCoverClearance": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_Rearset_Slot_R": [
+    "COL_R67_Silver"
+  ],
+  "Tool_Rearset_Hole_R_upper": [
+    "COL_R67_Silver"
+  ],
+  "Tool_Rearset_Hole_R_lower": [
+    "COL_R67_Silver"
+  ],
+  "Tool_Rearset_Hole_R_heel_top": [
+    "COL_R67_Silver"
+  ],
+  "Tool_Rearset_Hole_R_heel_bottom": [
+    "COL_R67_Silver"
+  ],
+  "Tool_Rearset_Slot_L": [
+    "COL_R67_Silver"
+  ],
+  "Tool_Rearset_Hole_L_upper": [
+    "COL_R67_Silver"
+  ],
+  "Tool_Rearset_Hole_L_lower": [
+    "COL_R67_Silver"
+  ],
+  "Tool_RiderTankClearance": [
+    "COL_R67_Seat"
+  ],
+  "Tool_PillionClearance": [
+    "COL_R67_Seat"
+  ],
+  "Tire_Front": [
+    "COL_R67_Rubber"
+  ],
+  "Wheel_Front": [
+    "COL_R67_Rim_Front"
+  ],
+  "Hub_Front": [
+    "COL_R67_Graphite"
+  ],
+  "Axle_Front": [
+    "COL_R67_Steel"
+  ],
+  "Tire_Rear": [
+    "COL_R67_Rubber"
+  ],
+  "Wheel_Rear": [
+    "COL_R67_Rim_Rear"
+  ],
+  "Hub_Rear": [
+    "COL_R67_Graphite"
+  ],
+  "Axle_Rear": [
+    "COL_R67_Steel"
+  ],
+  "Spoke_Front_00": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_01": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_02": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_03": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_04": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_05": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_06": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_07": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_08": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_09": [
+    "COL_R67_GlossBlack"
+  ],
+  "BrakeDisc_Front": [
+    "COL_R67_Steel",
+    "COL_R67_BlackPlastic"
+  ],
+  "Caliper_Front": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Front_Outboard": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Front_Bridge": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Front_PistonBoss": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Front_Bridge.001": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Front_PistonBoss.001": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Front_BleedNipple": [
+    "COL_R67_Steel"
+  ],
+  "Valve_Front": [
+    "COL_R67_Rubber"
+  ],
+  "Spoke_Rear_00": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_01": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_02": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_03": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_04": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_05": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_06": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_07": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_08": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_09": [
+    "COL_R67_GlossBlack"
+  ],
+  "BrakeDisc_Rear": [
+    "COL_R67_Steel",
+    "COL_R67_BlackPlastic"
+  ],
+  "Caliper_Rear": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Rear_Outboard": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Rear_Bridge": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Rear_PistonBoss": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Rear_Bridge.001": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Rear_PistonBoss.001": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Rear_BleedNipple": [
+    "COL_R67_Steel"
+  ],
+  "Valve_Rear": [
+    "COL_R67_Rubber"
+  ],
+  "RotorCarrier_Front": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Front_Arm_0": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Front_Bolt_0": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Front_Arm_1": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Front_Bolt_1": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Front_Arm_2": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Front_Bolt_2": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Front_Arm_3": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Front_Bolt_3": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Front_Arm_4": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Front_Bolt_4": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Ring_Front": [
+    "COL_R67_Steel",
+    "COL_R67_BlackPlastic"
+  ],
+  "ABS_Mount_Front_0": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Bolt_Front_0": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Mount_Front_1": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Bolt_Front_1": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Mount_Front_2": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Bolt_Front_2": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Rear": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Rear_Arm_0": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Rear_Bolt_0": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Rear_Arm_1": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Rear_Bolt_1": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Rear_Arm_2": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Rear_Bolt_2": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Rear_Arm_3": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Rear_Bolt_3": [
+    "COL_R67_Steel"
+  ],
+  "RotorCarrier_Rear_Arm_4": [
+    "COL_R67_Graphite"
+  ],
+  "RotorCarrier_Rear_Bolt_4": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Ring_Rear": [
+    "COL_R67_Steel",
+    "COL_R67_BlackPlastic"
+  ],
+  "ABS_Mount_Rear_0": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Bolt_Rear_0": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Mount_Rear_1": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Bolt_Rear_1": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Mount_Rear_2": [
+    "COL_R67_Steel"
+  ],
+  "ABS_Bolt_Rear_2": [
+    "COL_R67_Steel"
+  ],
+  "Spoke_Front_R65_00": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_R65_01": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_R65_02": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_R65_03": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Front_R65_04": [
+    "COL_R67_GlossBlack"
+  ],
+  "Caliper_Front_R65MountEar_0": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Front_R65MountEar_1": [
+    "COL_R67_Graphite"
+  ],
+  "Spoke_Rear_R65_00": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_R65_01": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_R65_02": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_R65_03": [
+    "COL_R67_GlossBlack"
+  ],
+  "Spoke_Rear_R65_04": [
+    "COL_R67_GlossBlack"
+  ],
+  "Caliper_Rear_R65AxleBracket": [
+    "COL_R67_Graphite"
+  ],
+  "Caliper_Rear_R65Banjo": [
+    "COL_R67_Steel",
+    "COL_R67_BlackPlastic"
+  ],
+  "Caliper_Rear_R65HydraulicHose": [
+    "COL_R67_Graphite"
+  ],
+  "Fork_Lower_L": [
+    "COL_R67_ForkLower_L"
+  ],
+  "Fork_Stanchion_L": [
+    "COL_R67_Chrome"
+  ],
+  "Fork_DustSeal_L": [
+    "COL_R67_Rubber"
+  ],
+  "Fork_Lower_R": [
+    "COL_R67_ForkLower_R"
+  ],
+  "Fork_Stanchion_R": [
+    "COL_R67_Chrome"
+  ],
+  "Fork_DustSeal_R": [
+    "COL_R67_Rubber"
+  ],
+  "TripleClamp_Lower": [
+    "COL_R67_Graphite"
+  ],
+  "Fender_Front": [
+    "COL_R67_Blue"
+  ],
+  "Windscreen": [
+    "COL_R67_OwnerWindscreen"
+  ],
+  "Dashboard": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_Bezel": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_LCD": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_Button_L": [
+    "COL_R67_Rubber"
+  ],
+  "Dashboard_IndicatorWindow_-1_0": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_IndicatorWindow_-1_1": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_IndicatorWindow_-1_2": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_IndicatorWindow_-1_3": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_Button_R": [
+    "COL_R67_Rubber"
+  ],
+  "Dashboard_IndicatorWindow_1_0": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_IndicatorWindow_1_1": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_IndicatorWindow_1_2": [
+    "COL_R67_LCD"
+  ],
+  "Dashboard_IndicatorWindow_1_3": [
+    "COL_R67_LCD"
+  ],
+  "SteeringDamper": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringDamper_Rod": [
+    "COL_R67_DamperGold"
+  ],
+  "SteeringDamper_Adjuster": [
+    "COL_R67_RedSwitch"
+  ],
+  "SteeringDamper_Eye_Body": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringDamper_Bolt_Body": [
+    "COL_R67_Silver"
+  ],
+  "SteeringDamper_Eye_End": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringDamper_Bolt_End": [
+    "COL_R67_Silver"
+  ],
+  "SteeringDamper_Clamp": [
+    "COL_R67_BlackPlastic"
+  ],
+  "ForkCap_L": [
+    "COL_R67_Silver"
+  ],
+  "ForkCap_Hex_-1": [
+    "COL_R67_Silver"
+  ],
+  "ForkCap_R": [
+    "COL_R67_Silver"
+  ],
+  "ForkCap_Hex_1": [
+    "COL_R67_Silver"
+  ],
+  "Ignition_Barrel": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Ignition_Rim": [
+    "COL_R67_Silver"
+  ],
+  "Ignition_KeySlot": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Cockpit_InnerPanel": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Fender_Front_Mount_L": [
+    "COL_R67_Steel"
+  ],
+  "Fender_Front_Mount_R": [
+    "COL_R67_Steel"
+  ],
+  "Tool_TripleClampFork_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Handlebar_ForkCollar_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Handlebar_L": [
+    "COL_R67_Graphite"
+  ],
+  "Grip_L": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Flange_L": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_BarEnd_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Grip_Rib_L_1": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_2": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_3": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_4": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_5": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_6": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_7": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_8": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_L_9": [
+    "COL_R67_Rubber"
+  ],
+  "SwitchHousing_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SwitchHousing_Rocker_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Lever_Pivot_L": [
+    "COL_R67_Graphite"
+  ],
+  "ClutchPerch": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_TripleClampFork_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Handlebar_ForkCollar_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Handlebar_R": [
+    "COL_R67_Graphite"
+  ],
+  "Grip_R": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Flange_R": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_BarEnd_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Grip_Rib_R_1": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_2": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_3": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_4": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_5": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_6": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_7": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_8": [
+    "COL_R67_Rubber"
+  ],
+  "Grip_Rib_R_9": [
+    "COL_R67_Rubber"
+  ],
+  "SwitchHousing_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SwitchHousing_Rocker_R": [
+    "COL_R67_RedSwitch"
+  ],
+  "Lever_Pivot_R": [
+    "COL_R67_Graphite"
+  ],
+  "BrakeReservoir": [
+    "COL_R67_BlackPlastic"
+  ],
+  "BrakeReservoir_Lid": [
+    "COL_R67_BlackPlastic"
+  ],
+  "BrakeReservoir_LevelGlass": [
+    "COL_R67_ScreenGlass"
+  ],
+  "BrakeReservoir_Hose": [
+    "COL_R67_Rubber"
+  ],
+  "PhoneMount_Stem": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_BallJoint": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Socket": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_LockWheel": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_ClampBridge": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Lever_End_L": [
+    "COL_R67_Silver"
+  ],
+  "ClutchCable_Upper": [
+    "COL_R67_Rubber"
+  ],
+  "Lever_End_R": [
+    "COL_R67_Silver"
+  ],
+  "Dashboard_CowlRim": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_Support_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_Isolator_L": [
+    "COL_R67_Rubber"
+  ],
+  "Cockpit_GaugeCheek_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_Support_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_Isolator_R": [
+    "COL_R67_Rubber"
+  ],
+  "Cockpit_GaugeCheek_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Cockpit_InnerDeck_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Cockpit_InnerDeck_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringStem_DustCover": [
+    "COL_R67_Rubber"
+  ],
+  "Cockpit_MainHarness": [
+    "COL_R67_Rubber"
+  ],
+  "Cockpit_HarnessConnector": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Cockpit_HarnessClip": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Cockpit_HarnessClip.001": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SideStand_Foot": [
+    "COL_R67_Graphite"
+  ],
+  "SideStand_Hinge_-160": [
+    "COL_R67_Graphite"
+  ],
+  "SideStand_Hinge_-133": [
+    "COL_R67_Graphite"
+  ],
+  "SideStand_Pivot": [
+    "COL_R67_Steel"
+  ],
+  "SideStand_FrameBracket": [
+    "COL_R67_Graphite"
+  ],
+  "SideStand_DeployTab": [
+    "COL_R67_Graphite"
+  ],
+  "SideStand_Spring": [
+    "COL_R67_Steel"
+  ],
+  "SideStand_SpringHook_Upper": [
+    "COL_R67_Steel"
+  ],
+  "SideStand_SpringHook_Lower": [
+    "COL_R67_Steel"
+  ],
+  "Headlight_Mount_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_Mount_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_Stem_L": [
+    "COL_R67_Rubber"
+  ],
+  "Indicator_Bulb_L": [
+    "COL_R67_Amber"
+  ],
+  "Indicator_MountNut_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_Stem_R": [
+    "COL_R67_Rubber"
+  ],
+  "Indicator_Bulb_R": [
+    "COL_R67_Amber"
+  ],
+  "Indicator_MountNut_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_SeatRail_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_SeatRail_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R51NoseCage": [
+    "COL_R67_Blue",
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_Lens": [
+    "COL_R67_ClearLens"
+  ],
+  "Headlight_InnerMask": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_Reflector": [
+    "COL_R67_Chrome"
+  ],
+  "Headlight_Housing": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_BulbSocket": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_Bulb": [
+    "COL_R67_ClearLens"
+  ],
+  "Headlight_FilamentSupport": [
+    "COL_R67_Silver"
+  ],
+  "Headlight_FilamentShield": [
+    "COL_R67_Chrome"
+  ],
+  "Headlight_PositionLens_L": [
+    "COL_R67_ClearLens"
+  ],
+  "Headlight_PositionReflector_L": [
+    "COL_R67_Chrome"
+  ],
+  "Headlight_PositionLens_R": [
+    "COL_R67_ClearLens"
+  ],
+  "Headlight_PositionReflector_R": [
+    "COL_R67_Chrome"
+  ],
+  "Mirror_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_Glass_L": [
+    "COL_R67_Mirror"
+  ],
+  "Mirror_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_Glass_R": [
+    "COL_R67_Mirror"
+  ],
+  "Tool_R53NoseCage": [
+    "COL_R67_NoseBlue"
+  ],
+  "Tool_R53PositionOpening_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_PositionSeat_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R53PositionOpening_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_PositionSeat_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Headlight_OpticShelf_0": [
+    "COL_R67_Chrome"
+  ],
+  "Headlight_OpticShelf_1": [
+    "COL_R67_Chrome"
+  ],
+  "Headlight_OpticShelf_2": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_L_0_Grommet": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R53_L_0_Washer": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_L_0_Bolt": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_L_1_Grommet": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R53_L_1_Washer": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_L_1_Bolt": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_R_0_Grommet": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R53_R_0_Washer": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_R_0_Bolt": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_R_1_Grommet": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R53_R_1_Washer": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R53_R_1_Bolt": [
+    "COL_R67_Chrome"
+  ],
+  "Windscreen_R54_UpperSeal": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Mount_L_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Tie_L_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Mount_L_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Tie_L_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Mount_R_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Tie_R_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Mount_R_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Windscreen_R54_Tie_R_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_Stem_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_InternalBallSeat_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_Stem_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_InternalBallSeat_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R65ScreenSlot_L_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R65ScreenSlot_L_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R65ScreenSlot_R_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R65ScreenSlot_R_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_R65_Hinge_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_R65_Hinge_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Cockpit_R65_HoodBack": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Swingarm_L": [
+    "COL_R67_GlossBlack"
+  ],
+  "Swingarm_Pivot_L": [
+    "COL_R67_Steel"
+  ],
+  "AxleAdjuster_L": [
+    "COL_R67_Silver"
+  ],
+  "AxleAdjuster_Screw_L": [
+    "COL_R67_Steel"
+  ],
+  "Swingarm_R": [
+    "COL_R67_GlossBlack"
+  ],
+  "Swingarm_Pivot_R": [
+    "COL_R67_Steel"
+  ],
+  "AxleAdjuster_R": [
+    "COL_R67_Silver"
+  ],
+  "AxleAdjuster_Screw_R": [
+    "COL_R67_Steel"
+  ],
+  "Swingarm_Brace": [
+    "COL_R67_GlossBlack"
+  ],
+  "Engine_Crankcase": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_Cylinders": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_CylinderHead": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_HeadCover": [
+    "COL_R67_Graphite"
+  ],
+  "Cylinder_CastingRib": [
+    "COL_R67_Graphite"
+  ],
+  "Cylinder_CastingRib.001": [
+    "COL_R67_Graphite"
+  ],
+  "Cylinder_CastingRib.002": [
+    "COL_R67_Graphite"
+  ],
+  "Cylinder_CastingRib.003": [
+    "COL_R67_Graphite"
+  ],
+  "Cylinder_CastingRib.004": [
+    "COL_R67_Graphite"
+  ],
+  "HeadBolt": [
+    "COL_R67_Steel"
+  ],
+  "HeadBolt.001": [
+    "COL_R67_Steel"
+  ],
+  "HeadBolt.002": [
+    "COL_R67_Steel"
+  ],
+  "HeadBolt.003": [
+    "COL_R67_Steel"
+  ],
+  "Airbox": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Radiator": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Radiator_Fin": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.001": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.002": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.003": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.004": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.005": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.006": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.007": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.008": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.009": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.010": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.011": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.012": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.013": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.014": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.015": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.016": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.017": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.018": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.019": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.020": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.021": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.022": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.023": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.024": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.025": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.026": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.027": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.028": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Fin.029": [
+    "COL_R67_Steel"
+  ],
+  "Radiator_Core": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.001": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.002": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.003": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.004": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.005": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.006": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.007": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.008": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.009": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.010": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.011": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.012": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.013": [
+    "COL_R67_Graphite"
+  ],
+  "Radiator_Core.014": [
+    "COL_R67_Graphite"
+  ],
+  "CoolantHose": [
+    "COL_R67_Rubber"
+  ],
+  "CoolantHose.001": [
+    "COL_R67_Rubber"
+  ],
+  "Exhaust_Flange": [
+    "COL_R67_Graphite"
+  ],
+  "Exhaust_Flange.001": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_AlternatorCover": [
+    "COL_R67_Graphite"
+  ],
+  "Sprocket_Front": [
+    "COL_R67_Steel",
+    "COL_R67_BlackPlastic"
+  ],
+  "Sprocket_Rear": [
+    "COL_R67_Steel",
+    "COL_R67_BlackPlastic"
+  ],
+  "Sprocket_Rear_Hub": [
+    "COL_R67_Graphite"
+  ],
+  "Sprocket_Bolt_0": [
+    "COL_R67_Steel"
+  ],
+  "Sprocket_Bolt_1": [
+    "COL_R67_Steel"
+  ],
+  "Sprocket_Bolt_2": [
+    "COL_R67_Steel"
+  ],
+  "Sprocket_Bolt_3": [
+    "COL_R67_Steel"
+  ],
+  "Sprocket_Bolt_4": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_000_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_000_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_000": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_000": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_001_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_001_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_001": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_001": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_002_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_002_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_002": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_002": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_003_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_003_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_003": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_003": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_004_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_004_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_004": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_004": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_005_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_005_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_005": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_005": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_006_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_006_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_006": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_006": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_007_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_007_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_007": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_007": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_008_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_008_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_008": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_008": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_009_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_009_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_009": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_009": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_010_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_010_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_010": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_010": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_011_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_011_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_011": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_011": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_012_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_012_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_012": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_012": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_013_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_013_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_013": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_013": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_014_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_014_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_014": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_014": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_015_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_015_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_015": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_015": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_016_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_016_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_016": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_016": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_017_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_017_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_017": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_017": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_018_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_018_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_018": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_018": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_019_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_019_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_019": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_019": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_020_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_020_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_020": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_020": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_021_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_021_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_021": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_021": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_022_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_022_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_022": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_022": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_023_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_023_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_023": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_023": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_024_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_024_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_024": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_024": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_025_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_025_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_025": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_025": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_026_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_026_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_026": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_026": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_027_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_027_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_027": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_027": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_028_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_028_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_028": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_028": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_029_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_029_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_029": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_029": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_030_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_030_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_030": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_030": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_031_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_031_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_031": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_031": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_032_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_032_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_032": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_032": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_033_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_033_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_033": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_033": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_034_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_034_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_034": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_034": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_035_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_035_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_035": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_035": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_036_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_036_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_036": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_036": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_037_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_037_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_037": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_037": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_038_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_038_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_038": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_038": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_039_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_039_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_039": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_039": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_040_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_040_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_040": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_040": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_041_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_041_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_041": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_041": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_042_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_042_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_042": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_042": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_043_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_043_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_043": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_043": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_044_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_044_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_044": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_044": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_045_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_045_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_045": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_045": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_046_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_046_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_046": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_046": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_047_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_047_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_047": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_047": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_048_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_048_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_048": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_048": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_049_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_049_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_049": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_049": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_050_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_050_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_050": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_050": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_051_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_051_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_051": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_051": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_052_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_052_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_052": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_052": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_053_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_053_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_053": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_053": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_054_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_054_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_054": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_054": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_055_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_055_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_055": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_055": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_056_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_056_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_056": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_056": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_057_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_057_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_057": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_057": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_058_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_058_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_058": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_058": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_059_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_059_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_059": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_059": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_060_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_060_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_060": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_060": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_061_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_061_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_061": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_061": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_062_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_062_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_062": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_062": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_063_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_063_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_063": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_063": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_064_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_064_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_064": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_064": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_065_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_065_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_065": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_065": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_066_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_066_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_066": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_066": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_067_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_067_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_067": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_067": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_068_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_068_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_068": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_068": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_069_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_069_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_069": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_069": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_070_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_070_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_070": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_070": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_071_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_071_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_071": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_071": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_072_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_072_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_072": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_072": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_073_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_073_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_073": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_073": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_074_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_074_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_074": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_074": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_075_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_075_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_075": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_075": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_076_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_076_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_076": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_076": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_077_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_077_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_077": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_077": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_078_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_078_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_078": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_078": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_079_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_079_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_079": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_079": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_080_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_080_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_080": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_080": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_081_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_081_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_081": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_081": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_082_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_082_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_082": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_082": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_083_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_083_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_083": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_083": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_084_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_084_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_084": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_084": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_085_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_085_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_085": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_085": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_086_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_086_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_086": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_086": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_087_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_087_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_087": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_087": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_088_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_088_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_088": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_088": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_089_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_089_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_089": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_089": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_090_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_090_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_090": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_090": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_091_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_091_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_091": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_091": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_092_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_092_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_092": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_092": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_093_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_093_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_093": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_093": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_094_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_094_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_094": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_094": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_095_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_095_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_095": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_095": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_096_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_096_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_096": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_096": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_097_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_097_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_097": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_097": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_098_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_098_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_098": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_098": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_099_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_099_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_099": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_099": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_100_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_100_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_100": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_100": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_101_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_101_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_101": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_101": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_102_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_102_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_102": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_102": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_103_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_103_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_103": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_103": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_104_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_104_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_104": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_104": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_105_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_105_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_105": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_105": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_106_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_106_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_106": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_106": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_107_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_107_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_107": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_107": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_108_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_108_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_108": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_108": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_109_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_109_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_109": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_109": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_110_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_110_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_110": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_110": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_111_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_111_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_111": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_111": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_112_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_112_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_112": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_112": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_113_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_113_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_113": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_113": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_114_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_114_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_114": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_114": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_115_L": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Link_115_R": [
+    "COL_R67_Steel"
+  ],
+  "Chain_Roller_115": [
+    "COL_R67_Graphite"
+  ],
+  "Chain_Pin_115": [
+    "COL_R67_Steel"
+  ],
+  "Engine_OutputShaft": [
+    "COL_R67_Graphite"
+  ],
+  "Sprocket_Front_Nut": [
+    "COL_R67_Steel"
+  ],
+  "Shock_Piston": [
+    "COL_R67_Chrome"
+  ],
+  "Shock_Body": [
+    "COL_R67_Graphite"
+  ],
+  "Shock_BumpStop": [
+    "COL_R67_Graphite"
+  ],
+  "RearShock_Spring": [
+    "COL_R67_White"
+  ],
+  "Shock_SpringSeat_Lower": [
+    "COL_R67_Graphite"
+  ],
+  "Shock_SpringSeat_Upper": [
+    "COL_R67_Graphite"
+  ],
+  "Shock_SpringSeat_Adjuster": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_UpperEye": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_UpperPin": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_UpperEar_L": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_UpperWasher_L": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_UpperNut_L": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_UpperEar_R": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_UpperWasher_R": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_UpperHead_R": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_LowerEye": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_LowerPin": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_LowerEar_L": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_LowerWasher_L": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_LowerNut_L": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_LowerEar_R": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_LowerWasher_R": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_LowerHead_R": [
+    "COL_R67_Chrome"
+  ],
+  "ShockMount_UpperCrossmember": [
+    "COL_R67_Graphite"
+  ],
+  "ShockMount_LowerCrossmember": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_SprocketCover": [
+    "COL_R67_Graphite"
+  ],
+  "Rearset_R": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_Washer_R_upper": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_Bolt_R_upper": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_FrameBoss_R_upper": [
+    "COL_R67_Graphite"
+  ],
+  "Rearset_Washer_R_lower": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_Bolt_R_lower": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_FrameBoss_R_lower": [
+    "COL_R67_Graphite"
+  ],
+  "Footpeg_Clevis_R_Rear": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_Clevis_R_Front": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_FoldPin_R": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_R": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_Rubber_R": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_0": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_1": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_2": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_3": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_4": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_5": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_6": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_7": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_R_8": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Feeler_R": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_Arm_Rear": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_Arm_Front": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_ToePad": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_ToeRidge_0": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_ToeRidge_1": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_ToeRidge_2": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_ToeRidge_3": [
+    "COL_R67_Silver"
+  ],
+  "BrakePedal_ToeRidge_4": [
+    "COL_R67_Silver"
+  ],
+  "BrakeMaster_RearBody": [
+    "COL_R67_Graphite"
+  ],
+  "BrakeMaster_RearPushrod": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_L": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_Washer_L_upper": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_Bolt_L_upper": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_FrameBoss_L_upper": [
+    "COL_R67_Graphite"
+  ],
+  "Rearset_Washer_L_lower": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_Bolt_L_lower": [
+    "COL_R67_Silver"
+  ],
+  "Rearset_FrameBoss_L_lower": [
+    "COL_R67_Graphite"
+  ],
+  "Footpeg_Clevis_L_Rear": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_Clevis_L_Front": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_FoldPin_L": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_L": [
+    "COL_R67_Silver"
+  ],
+  "Footpeg_Rubber_L": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_0": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_1": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_2": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_3": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_4": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_5": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_6": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_7": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Ridge_L_8": [
+    "COL_R67_Rubber"
+  ],
+  "Footpeg_Feeler_L": [
+    "COL_R67_Silver"
+  ],
+  "ShiftLever_Arm": [
+    "COL_R67_Silver"
+  ],
+  "ShiftLever_ToeRubber": [
+    "COL_R67_Rubber"
+  ],
+  "ShiftLink_Rod": [
+    "COL_R67_Silver"
+  ],
+  "ShiftLink_InputArm": [
+    "COL_R67_Silver"
+  ],
+  "ShiftLink_OutputArm": [
+    "COL_R67_Silver"
+  ],
+  "ShiftLink_Joint_Input": [
+    "COL_R67_Silver"
+  ],
+  "ShiftLink_Joint_Output": [
+    "COL_R67_Silver"
+  ],
+  "Exhaust_Muffler": [
+    "COL_R67_Graphite"
+  ],
+  "Exhaust_EndCap": [
+    "COL_R67_Silver"
+  ],
+  "Exhaust_Outlet": [
+    "COL_R67_Graphite"
+  ],
+  "Exhaust_Outlet_Lip": [
+    "COL_R67_Silver"
+  ],
+  "Exhaust_HeatShield": [
+    "COL_R67_Silver"
+  ],
+  "HeatShieldBolt_01": [
+    "COL_R67_Steel"
+  ],
+  "HeatShieldStandoff_01": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_ClutchCover": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_CoverInset_R": [
+    "COL_R67_EngineBadge"
+  ],
+  "Engine_BoltBoss_R_0": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_R_0": [
+    "COL_R67_Steel"
+  ],
+  "Engine_BoltBoss_R_1": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_R_1": [
+    "COL_R67_Steel"
+  ],
+  "Engine_BoltBoss_R_2": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_R_2": [
+    "COL_R67_Steel"
+  ],
+  "Engine_BoltBoss_R_3": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_R_3": [
+    "COL_R67_Steel"
+  ],
+  "Engine_BoltBoss_R_4": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_R_4": [
+    "COL_R67_Steel"
+  ],
+  "Tool_TransmissionCaseSupport": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_CoverInset_L": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_AlternatorHexSocket": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_L_0": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_L_0": [
+    "COL_R67_Steel"
+  ],
+  "Engine_BoltBoss_L_1": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_L_1": [
+    "COL_R67_Steel"
+  ],
+  "Engine_BoltBoss_L_2": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_L_2": [
+    "COL_R67_Steel"
+  ],
+  "Engine_BoltBoss_L_3": [
+    "COL_R67_Graphite"
+  ],
+  "Crankcase_Bolt_L_3": [
+    "COL_R67_Steel"
+  ],
+  "ChainGuard": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_ChainVent_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_ChainVent_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_ChainGuardRoof": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PassengerPeg_L": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPegExhaustEar_R": [
+    "COL_R67_Graphite"
+  ],
+  "Exhaust_HangerBolt": [
+    "COL_R67_Steel"
+  ],
+  "Exhaust_MufflerHangerTab": [
+    "COL_R67_Graphite"
+  ],
+  "TripleClamp_Upper": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Handlebar_Riser_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Handlebar_Riser_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Arm_LLower": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Jaw_LLower": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Contact_LLower": [
+    "COL_R67_Rubber"
+  ],
+  "PhoneMount_Arm_LUpper": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Jaw_LUpper": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Contact_LUpper": [
+    "COL_R67_Rubber"
+  ],
+  "PhoneMount_Arm_RLower": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Jaw_RLower": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Contact_RLower": [
+    "COL_R67_Rubber"
+  ],
+  "PhoneMount_Arm_RUpper": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Jaw_RUpper": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_Contact_RUpper": [
+    "COL_R67_Rubber"
+  ],
+  "PhoneMount_HandleClamp": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Lever_L": [
+    "COL_R67_Silver"
+  ],
+  "Lever_R": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R": [
+    "COL_R67_Silver"
+  ],
+  "SideStand": [
+    "COL_R67_Graphite"
+  ],
+  "Indicator_Base_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_L": [
+    "COL_R67_ClearLens"
+  ],
+  "Indicator_Base_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_R": [
+    "COL_R67_ClearLens"
+  ],
+  "Exhaust_Header_L": [
+    "COL_R67_BronzePipe"
+  ],
+  "Intake_Manifold_L": [
+    "COL_R67_Rubber"
+  ],
+  "ThrottleBody_L": [
+    "COL_R67_Graphite"
+  ],
+  "Intake_AirboxOutlet_L": [
+    "COL_R67_Rubber"
+  ],
+  "Intake_Clamp_L0": [
+    "COL_R67_Silver"
+  ],
+  "Intake_Clamp_L1": [
+    "COL_R67_Silver"
+  ],
+  "Exhaust_Header_R": [
+    "COL_R67_BronzePipe"
+  ],
+  "Intake_Manifold_R": [
+    "COL_R67_Rubber"
+  ],
+  "ThrottleBody_R": [
+    "COL_R67_Graphite"
+  ],
+  "Intake_AirboxOutlet_R": [
+    "COL_R67_Rubber"
+  ],
+  "Intake_Clamp_R0": [
+    "COL_R67_Silver"
+  ],
+  "Intake_Clamp_R1": [
+    "COL_R67_Silver"
+  ],
+  "ThrottleBody_SharedShaft": [
+    "COL_R67_Steel"
+  ],
+  "Exhaust_Collector": [
+    "COL_R67_BronzePipe"
+  ],
+  "Exhaust_LinkPipe": [
+    "COL_R67_BronzePipe"
+  ],
+  "Exhaust_JointClamp": [
+    "COL_R67_Silver"
+  ],
+  "Exhaust_ChamberSeam_-1": [
+    "COL_R67_Steel"
+  ],
+  "Exhaust_ChamberSeam_1": [
+    "COL_R67_Steel"
+  ],
+  "OxygenSensor_Boss": [
+    "COL_R67_Graphite"
+  ],
+  "OxygenSensor": [
+    "COL_R67_Silver"
+  ],
+  "OxygenSensorWire": [
+    "COL_R67_BlackPlastic"
+  ],
+  "OxygenSensor_Connector": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Airbox_Breather": [
+    "COL_R67_Rubber"
+  ],
+  "Exhaust_ChamberMount_-1": [
+    "COL_R67_Graphite"
+  ],
+  "Exhaust_ChamberMount_1": [
+    "COL_R67_Graphite"
+  ],
+  "Airbox_Lid": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Airbox_LidBolt_-95_-118": [
+    "COL_R67_Steel"
+  ],
+  "Airbox_LidBolt_95_-118": [
+    "COL_R67_Steel"
+  ],
+  "Airbox_LidBolt_-95_37": [
+    "COL_R67_Steel"
+  ],
+  "Airbox_LidBolt_95_37": [
+    "COL_R67_Steel"
+  ],
+  "PhoneMount": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PhoneMount_RubberPad": [
+    "COL_R67_Rubber"
+  ],
+  "GuardMount_Rear_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_Rear_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_Main_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_Cradle_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_Main_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_Cradle_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Fairing_MountTab_L0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Fairing_MountTab_L1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Fairing_MountTab_R0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Fairing_MountTab_R1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "PassengerPegHanger_L": [
+    "COL_R67_Silver"
+  ],
+  "Tool_PillionWindow_L": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_PillionBoltHole_L_0": [
+    "COL_R67_Graphite"
+  ],
+  "PassengerPegMountBolt_L_0": [
+    "COL_R67_Steel"
+  ],
+  "PassengerPegFrameTab_L_0": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_PillionBoltHole_L_1": [
+    "COL_R67_Graphite"
+  ],
+  "PassengerPegMountBolt_L_1": [
+    "COL_R67_Steel"
+  ],
+  "PassengerPegFrameTab_L_1": [
+    "COL_R67_Graphite"
+  ],
+  "PassengerPegHanger_R": [
+    "COL_R67_Silver"
+  ],
+  "Tool_PillionWindow_R": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_PillionBoltHole_R_0": [
+    "COL_R67_Graphite"
+  ],
+  "PassengerPegMountBolt_R_0": [
+    "COL_R67_Steel"
+  ],
+  "PassengerPegFrameTab_R_0": [
+    "COL_R67_Graphite"
+  ],
+  "Tool_PillionBoltHole_R_1": [
+    "COL_R67_Graphite"
+  ],
+  "PassengerPegMountBolt_R_1": [
+    "COL_R67_Steel"
+  ],
+  "PassengerPegFrameTab_R_1": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_R65RearCasting": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_R65CastingRib_L_0": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_R65CastingRib_L_1": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_R65CastingRib_L_2": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_R65CastingRib_R_0": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_R65CastingRib_R_1": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_R65CastingRib_R_2": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_R_0_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_R_1_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_R_2_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_R_3_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_R_4_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_L_0_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_L_1_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_L_2_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Engine_BoltBoss_L_3_R65Root": [
+    "COL_R67_Graphite"
+  ],
+  "Body_BellyPan": [
+    "COL_R67_BellyLip"
+  ],
+  "Body_SideFairing": [
+    "COL_R67_Livery_main"
+  ],
+  "Body_Tail": [
+    "COL_R67_TailWordmark"
+  ],
+  "Body_Tank": [
+    "COL_R67_Livery_tank"
+  ],
+  "Body_TankSideTrim": [
+    "COL_R67_Livery_trim"
+  ],
+  "Body_UpperCowling": [
+    "COL_R67_Blue"
+  ],
+  "Seat_Pillion": [
+    "COL_R67_Seat"
+  ],
+  "Seat_Rider": [
+    "COL_R67_Seat"
+  ],
+  "Body_CowlingSide": [
+    "COL_R67_Blue"
+  ],
+  "Body_SeatSide": [
+    "COL_R67_Livery_seat"
+  ],
+  "Body_PillionBase": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Body_NoseCheek": [
+    "COL_R67_Blue"
+  ],
+  "Body_NoseSideReturn": [
+    "COL_R67_Blue"
+  ],
+  "Body_WindscreenSeat": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Body_NoseAssembly": [
+    "COL_R67_NoseBlue"
+  ],
+  "Body_MidSideCover": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Body_UpperSideCowl": [
+    "COL_R67_Blue"
+  ],
+  "Seat_Pillion_FrontSeam": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Seat_Pillion_Pan": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Body_PillionSidePanel": [
+    "COL_R67_TailWordmark"
+  ],
+  "Body_NoseLowerValance": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R47Aperture_Headlight_Lens": [],
+  "Tool_R47Aperture_Windscreen": [],
+  "Tool_R49NoseJoint": [],
+  "Tool_R49TrimJoint": [],
+  "Tool_R49TailJoint": [],
+  "Body_NoseApertureReturn": [
+    "COL_R67_Blue"
+  ],
+  "Tool_R50FairingJoint": [],
+  "Tool_R61SeatSideJoint": [],
+  "Tool_R61PillionSeatJoint": [],
+  "PassengerPeg_L_Grip_1": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_L_Grip_2": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_L_Grip_3": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_L_Grip_4": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_L_Grip_5": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_L_Grip_6": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_L_Grip_7": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_L_Grip_8": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPegPivot_L": [
+    "COL_R67_Steel"
+  ],
+  "Tool_TailFrameClearance_R": [
+    "COL_R67_GlossBlack"
+  ],
+  "Taillight_Housing": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FenderSlot_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Taillight_Lens": [
+    "COL_R67_RedLens"
+  ],
+  "Tool_TaillightAperture": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_TailFrameClearance_L": [
+    "COL_R67_GlossBlack"
+  ],
+  "Tool_FenderSlot_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "FuelCap_Bolt_2": [
+    "COL_R67_Silver"
+  ],
+  "FuelCap_Hinge": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapHex_2": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapBore_3": [
+    "COL_R67_Silver"
+  ],
+  "Tool_FuelCapBore_1": [
+    "COL_R67_Silver"
+  ],
+  "Tool_FuelCapBore_0": [
+    "COL_R67_Silver"
+  ],
+  "FuelCap_Bolt_0": [
+    "COL_R67_Silver"
+  ],
+  "FuelCap_Bolt_3": [
+    "COL_R67_Silver"
+  ],
+  "FuelCap": [
+    "COL_R67_Silver"
+  ],
+  "Tool_FuelCapHex_3": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapHex_0": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapBore_4": [
+    "COL_R67_Silver"
+  ],
+  "FuelCap_Bolt_1": [
+    "COL_R67_Silver"
+  ],
+  "FuelCap_Bolt_4": [
+    "COL_R67_Silver"
+  ],
+  "FuelCap_Gasket": [
+    "COL_R67_BlackPlastic"
+  ],
+  "FuelCap_Core": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapHex_1": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapHex_4": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapRecess": [
+    "COL_R67_BlackPlastic"
+  ],
+  "FuelCap_LockCover": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_FuelCapBore_2": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_1": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_2": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_3": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_4": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_5": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_6": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_7": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPeg_R_Grip_8": [
+    "COL_R67_Silver"
+  ],
+  "PassengerPegPivot_R": [
+    "COL_R67_Steel"
+  ],
+  "Frame_SteeringHead": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringStem_Column": [
+    "COL_R67_Steel"
+  ],
+  "Frame_HeadGusset_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_StayRoot_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_HeadGusset_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Dashboard_StayRoot_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_UpperRail_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_LowerRail_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_FrontUpright_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_InnerDiagonal_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_InnerVertical_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_InnerCrossbar_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardBar_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_Sleeve_Upper_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardBar_Slider_Upper_L": [
+    "COL_R67_Rubber"
+  ],
+  "GuardBar_SliderCap_Upper_L": [
+    "COL_R67_Rubber"
+  ],
+  "GuardMount_LockBolt_Upper_Top_L": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_LockBolt_Upper_Bottom_L": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_Sleeve_Middle_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardBar_Slider_Middle_L": [
+    "COL_R67_Rubber"
+  ],
+  "GuardBar_SliderCap_Middle_L": [
+    "COL_R67_Rubber"
+  ],
+  "GuardMount_LockBolt_Middle_Top_L": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_LockBolt_Middle_Bottom_L": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_Sleeve_Bottom_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_BottomCap_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_RearBolt_L": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_Upper_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_Lower_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_UpperFoot_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_LowerFoot_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_UpperRail_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_LowerRail_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_FrontUpright_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_InnerDiagonal_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_InnerVertical_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_Guard_InnerCrossbar_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardBar_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_Sleeve_Upper_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardBar_Slider_Upper_R": [
+    "COL_R67_Rubber"
+  ],
+  "GuardBar_SliderCap_Upper_R": [
+    "COL_R67_Rubber"
+  ],
+  "GuardMount_LockBolt_Upper_Top_R": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_LockBolt_Upper_Bottom_R": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_Sleeve_Middle_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardBar_Slider_Middle_R": [
+    "COL_R67_Rubber"
+  ],
+  "GuardBar_SliderCap_Middle_R": [
+    "COL_R67_Rubber"
+  ],
+  "GuardMount_LockBolt_Middle_Top_R": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_LockBolt_Middle_Bottom_R": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_Sleeve_Bottom_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_BottomCap_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_RearBolt_R": [
+    "COL_R67_Steel"
+  ],
+  "GuardMount_Upper_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_Lower_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_UpperFoot_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "GuardMount_LowerFoot_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_Subframe_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Frame_Subframe_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringDamper_FixedBracket": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringDamper_HeadBolt_-1": [
+    "COL_R67_Steel"
+  ],
+  "SteeringDamper_HeadBolt_1": [
+    "COL_R67_Steel"
+  ],
+  "SteeringDamper_BodyPivot": [
+    "COL_R67_Steel"
+  ],
+  "SteeringDamper_MovingBracket": [
+    "COL_R67_BlackPlastic"
+  ],
+  "SteeringDamper_EndPivot": [
+    "COL_R67_Steel"
+  ],
+  "SteeringDamper_ClampBolt": [
+    "COL_R67_Steel"
+  ],
+  "Indicator_Rear_Bridge_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_Rear_Stem_L": [
+    "COL_R67_Rubber"
+  ],
+  "Indicator_Rear_Housing_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_Rear_Lens_L": [
+    "COL_R67_ClearLens"
+  ],
+  "Indicator_Rear_Bulb_L": [
+    "COL_R67_Amber"
+  ],
+  "Indicator_Rear_Bridge_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_Rear_Stem_R": [
+    "COL_R67_Rubber"
+  ],
+  "Indicator_Rear_Housing_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Indicator_Rear_Lens_R": [
+    "COL_R67_ClearLens"
+  ],
+  "Indicator_Rear_Bulb_R": [
+    "COL_R67_Amber"
+  ],
+  "Mirror_MountBase_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Mirror_MountBase_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Fender_Front_MountSeat_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Fender_Front_MountSeat_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R61FairingVent": [
+    "COL_R67_Blue"
+  ],
+  "Body_SideIntakeInner_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Body_SideIntakeInner_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Radiator_CoreBacking": [
+    "COL_R67_BlackPlastic"
+  ],
+  "LicensePlate": [
+    "COL_R67_OwnerPlate"
+  ],
+  "LicensePlate_RootEar_L": [
+    "COL_R67_BlackPlastic"
+  ],
+  "LicensePlate_RootBolt_L": [
+    "COL_R67_Steel"
+  ],
+  "LicensePlate_RootEar_R": [
+    "COL_R67_BlackPlastic"
+  ],
+  "LicensePlate_RootBolt_R": [
+    "COL_R67_Steel"
+  ],
+  "LicensePlate_Carrier": [
+    "COL_R67_BlackPlastic"
+  ],
+  "LicensePlate_Crossmember": [
+    "COL_R67_BlackPlastic"
+  ],
+  "LicensePlate_Bolt_L_0": [
+    "COL_R67_Steel"
+  ],
+  "LicensePlate_Bolt_L_1": [
+    "COL_R67_Steel"
+  ],
+  "LicensePlate_Bolt_R_0": [
+    "COL_R67_Steel"
+  ],
+  "LicensePlate_Bolt_R_1": [
+    "COL_R67_Steel"
+  ],
+  "LicensePlate_LampHousing": [
+    "COL_R67_BlackPlastic"
+  ],
+  "LicensePlate_LampLens": [
+    "COL_R67_ClearLens"
+  ],
+  "LicensePlate_ReflectorBridge": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Reflector_Rear_Housing": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Reflector_Rear": [
+    "COL_R67_RedLens"
+  ],
+  "LicensePlate_IndicatorBridge": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Body_SideUpperReturn": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Body_TankUnderCowl": [
+    "COL_R67_BlackPlastic"
+  ],
+  "Tool_R64Passage_GuardMount_Upper_L": [
+    "COL_R67_Blue"
+  ],
+  "Tool_R64Passage_GuardMount_Upper_R": [
+    "COL_R67_Blue"
+  ],
+  "Tool_R64Passage_GuardMount_Lower_L": [
+    "COL_R67_Blue"
+  ],
+  "Tool_R64Passage_GuardMount_Lower_R": [
+    "COL_R67_Blue"
+  ]
+}

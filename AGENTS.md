@@ -1,3 +1,89 @@
+## 当前 r74 灯下折边及整套牌照架（优先于以下历史）
+
+唯一工作源 `reconstruction_v2/model_history/GSX250R.blend`。本地模型提交 `297244286d26fa0b45991b4b9925fa7ca9128dbe`。磁盘源和提交回读 SHA256 均为 `a3893ce4f44d18248e672629671ba22d36bb562704643583d7b88ab615f199c8`。Blender 5.3.1 MCP CLI 后台处理，无子智能体，无推送。
+
+- 按实拍联动 `R68_NoseShoulder`、`R68_DuctFloor`、`Body_SideFairing` 与两侧 `R74_InnerLap`。后牌架连同转向灯、牌照灯、反光片和下托一起重做。本地号牌及固定件整体下移 17 mm，保留牌面、倾角和原有背光仪表。
+- 迁移入口 `integrate_assemblies_r74.build` 只供原始 r73 使用，禁止对当前模型重跑。按 `data/current_controls/manifest.json` 的 r74 段查找 125 份本版控制，其余沿用 r73 及更早索引。检查相机、灯光、地面、冻结网格禁止保存回源。
+- 变更 125 个对象，含新增 56 个，未删除。回读核对 1,723 个对象签名、1,711 份材质槽归属和 39 张内嵌图清单。1,183 份零件记录、6,192 组指定避让、304 组安装接触和 7 组光学接口检查前后一致。B/C 与全角度实测形似仍为 NOT_PASSED。详见 [r74 记录](docs/owner_r74.md)。正式渲染为 `reconstruction_v2/renders/r74_final/`，对照旧图为 `renders/r74_before/`。
+
+---
+
+## 当前 r73 版花、开关与链罩复核（优先于以下历史）
+
+唯一工作源 `reconstruction_v2/model_history/GSX250R.blend`。本地模型提交 `6495363c352205f9d57a7d072b90fc139c8a9eaf`，源及提交 SHA256 均为 `4d2b0e7b29ad6ad4bdc3aea86100ff08b0c96cfa1a9c85ce7de88c7378fe5153`。Blender 5.3.1 MCP CLI 后台处理，无子智能体，无推送。
+
+- 与 r72 同属一轮实拍重建。收尾修正 MOTUL 图标、250R 文字角度、左右开关标记和链罩支撑。保留仪表背光，`Dashboard["Backlight"]` 默认 2.7。迁移入口 `integrate_assemblies_r73.build` 只接受原始 r72，禁止对当前源重跑。按 r73、r72 和更早版本的 manifest 依次定位控制文件。
+- 相对 r71 合计变更 761 个对象，其中新增 155 个，未删除对象。回读核对 1,667 个对象签名、1,655 份材质槽归属及 39 张内嵌图清单。1,127 份零件记录、5,678 组指定避让、229 组安装接触与 7 组光学接口的检查结果一致。 B/C 和全角度实测形似仍为 NOT_PASSED。详见 [本版记录](docs/owner_r73.md)。正式图只看 `renders/r73_final/`。不得保存任何检查场景或冻结网格。
+
+---
+
+## 当前 r72 车身、传动与亮屏仪表（优先于以下历史）
+
+唯一工作源 `reconstruction_v2/model_history/GSX250R.blend`。本地模型提交 `f30d47ea2bb300b43728fff30f98da82ec9970d1`，源及 Git 回读 SHA256 均为 `ea949ea79dfbe811ced20c3f35da211d7096001a07126adfaaece29737b6447b`。Blender 5.3.1 MCP CLI 后台操作，无子智能体，无推送。
+
+- 迁移入口 `integrate_assemblies_r72.build` 仅从原始 r71 执行，禁止在当前版重跑。按 `data/current_controls/manifest.json` 中 r72 的控制索引定位新件，保留护杠路径曲线、油箱共享法线供体、车头控制和实时避让关系。`Dashboard["Backlight"]` 默认 2.7，设为 0 熄屏。屏显读数为示意。保留本地号牌。
+- 首次整车合并发现油箱与驾驶舱内板相交，未保存。采用收回油箱前端五排控制点的 `fitted` 版本。正式预览仅使用 `renders/r72_final/`，对照来源 `renders/r72_origin/`。禁止把检查灯、相机、地面及冻结网格保存进模型。
+- 本次 752 个对象有变更，其中新增 146 个，没有删除对象。重新打开后，1,658 个对象签名、1,646 份材质槽归属和 39 张内嵌图的清单均与保存前一致。1,118 个零件记录、4,214 组避让、211 组安装接触和 7 组光学接口的检查结果一致。 仅为选定静态检查，B/C 和全角度实测形似仍为 NOT_PASSED。详见 [本版记录](docs/owner_r72.md)。
+
+---
+
+## 当前 r71 灯组、仪表、点火锁与尾底（优先于以下历史）
+
+唯一工作源 `reconstruction_v2/model_history/GSX250R.blend`。独立本地模型提交 `e80899dfb5c618e6dd3ec5dc7cf85c585e806993`，源及提交的 SHA256 均为 `d74366f822e00a4f2e02a5e61ae9451c6139a7bdd437c61d0f9c190c0bc08161`。Blender 5.3.1 MCP CLI 后台执行，未操作交互窗口，无子智能体，无推送。
+
+- 依 IMG 63、66、72 联动 `Tool_R53NoseCage`、`R68_NoseShoulder` 和 `R68_DuctFloor`，重做主灯、黑边、眉灯与开口。依 IMG 65 重做熄屏仪表、钥匙孔、联板和顶盖。依铃木 Fig.474A 和原装牌架拆卸记录补尾底，依 IMG 57、59 调整尾灯。保留 r70 手机支架、钛尺、本地号牌、排气口与边撑。
+- 迁移入口 `integrate_assemblies_r71.build` 仅接受原始 r70，严禁在 r71 重跑。按 `data/current_controls/manifest.json` 的 r71 段查新控制，其余沿用 r70 及以下。预览相机、灯、冻结网格和地面禁止存回源。
+- 172 项变更含 127 个新增，未删除。回读核对 1512 个对象签名、1500 项材质槽、29 张内嵌图。所列静态检查通过。尾底几何为参考推定，行程与整车 1:1 未验证，B/C 仍为 NOT_PASSED。详见 [本轮记录](docs/owner_r71.md)、本地 `qa/r71_{saved,readback,consistency,model_history}.json`。本轮正式图只用 `renders/r71_final/`，`r71_accepted` 是被否决的试验，正式保存来自 `r71_joined`。
+
+---
+
+## 当前 r70 车头、车牌、驾驶位附件、排气口与边撑（优先于以下历史）
+
+唯一工作源 `reconstruction_v2/model_history/GSX250R.blend`。本机模型提交 `a284d03e5d154cf57f43136f0c79b20f735bf6cb`，源与提交 SHA256 均为 `5fb906c3687fe5b00b637633e2775a3e0ab48afee864eb5f039bc0a666af43f5`。前一版 r69 在同一独立本地仓库。Blender 5.3.1 MCP CLI 后台处理，未控制交互窗口，无子智能体、无推送。
+
+- 车头联动灯组和开口工具、风挡和镜座，重排黑色驾驶位内板与侧面折线。保留 r69 侧板接缝、原车护杠和车身上色。车主点选 IMG 57、59 号牌，当前版为凸字、上部双帽、中央反光片。旧牌号图仍内嵌但已从牌面解绑。依 IMG 65 重做手机支架与钛尺，依 IMG 57、59、69 重做尾口与左边撑回位簧。原 `SideStand_Spring` 已退役，保留隐藏，活跃件为 `R70_StandReturnSpring`。后减震未改。
+- 本轮涉及 237 个对象，内含 81 个新增。未删除对象。保存后核对 1,385 个对象源签名和 1,373 份材质槽归属，29 张图片内嵌。270 项零件记录、1,370 组避让、145 组安装及 7 组灯具接口与保存前相同。已检查指定静态关系，未验证行程或全车实测形似，B/C 仍为 NOT_PASSED。参见 [六处实拍复核](docs/owner_r70.md) 及本地 `qa/r70_{saved,readback,model_history}.json`。
+- 入口 `integrate_details_r70.build` 仅接受归档 r69，不可对现有 r70 重复执行。几何控制见 `data/current_controls/manifest.json` 的 r70 段与对应 `*_r70.json`。图片、节点和材质以正式 blend 为准。检查用临时灯光、地面、相机和求值缓存严禁保存回源。
+
+---
+
+## 当前 r69 灯组、前挡泥板及左右版花复核（优先于以下历史）
+
+唯一正式源 `reconstruction_v2/model_history/GSX250R.blend`。本机模型提交 `0f0d0b786ffa86e5536f375c73efa22813b090b5`，文件与提交回读 SHA256 一致，均为 `17521987ffd8ceaadec5e2a3bd2462503db2610fdae0dc2586515cc99d647c0d`。与下方 r68 属同一次实拍重建，均由主线程独立操作 Blender 5.3.1 MCP CLI，未推送。
+
+- 灯组与几何提交 `e7b24a2a58dc1f8316795e082d0124925ee7c860`。最终提交只修正左侧主板底部色块、字样与金属反光中的旧残影。几何和槽位及局部检查结果与灯组提交一致。`scripts/finish_port_r69.py` 只用于该父源，禁止覆盖当前模型。当前文件核验以 `qa/r69_ink_{saved,readback,model_history}.json`、`qa/r69_ink_audit.json` 为准，`r69_saved.json` 等记录的是上一步。
+
+- 以 IMG 66 的主灯宽高和挡泥板前缘为准，联动反射碗、灯罩、内框、眉灯、切孔和前罩控制。前挡泥板新增左右固定件。修改前转向灯、左下 SUZUKI 和两侧尾标。r69 A 有折叠和穿插，未保存。B 使用眉灯与开孔共同的横向变换，反射刻纹随段宽收浅。
+- `scripts/integrate_optics_r69.py` 只接受原始 r68，禁止在 r69 重跑历史构建。保持 `Tool_R53NoseCage`、灯具开孔及现有实时依赖。控制文件按 `data/current_controls/manifest.json` 先查 r69 列出的 30 个，再按 r68 及 r65 索引。内嵌版花、材质节点以当前 blend 为准。所有渲染检查场景禁止回写。
+- 本步变更 24 个已有对象的几何或材质槽，新增 6 个。相对 r67 两步合并变更 87 个既有对象，新增 47 个，无删除。重新打开核对 1304 个对象源签名、1292 个对象材质槽归属及 29 张打包图片清单。保存前后局部审计一致。89 个求值网格无拓扑异常和自交候选，798 组非配合表面、另 7 组光学表面无交叉，67 组安装接触存在。范围限所列静态检查。
+- 正式图为 `reconstruction_v2/renders/r69_final/`，对照见 `renders/r69_comparison.jpg`、`r69_details.jpg` 和 `r69_front.jpg`。证据在 `reconstruction_v2/qa/r69_readback*.json` 和 `qa/r69_model_history.json`。相机及全角度形似仍未通过 B/C 和 1:1 验收。参见 [实拍重建记录](docs/owner_r68.md)。
+
+---
+
+## r68 实拍外形重建（中间版本，现行模型见上方 r69）
+
+唯一正式源 `reconstruction_v2/model_history/GSX250R.blend`。本地模型提交 `0e250dff8ac4ec9b01c276cd4180ea5180a76add`。源和提交回读 SHA256 均为 `868639e6e910993ea7d9b607582b53edb82cc3ef19c961b0d4c2e992bfd61210`。本轮使用 Blender 5.3.1 和 Blender MCP CLI，主线程独立完成，未推送。
+
+- 以 IMG 62、63、69 为主，66、70 补充。r67 彩色父源上重建车头侧罩、短折面、主侧板、S 饰板、座侧及内衬，联动油箱、灯具、挡泥板、轮胎、隔热罩与版花。保留现款附件、真实发动机开敞和共用油箱网格。当前材质与打包图案以 blend 为准。
+- `integrate_owner_r68.build` 只供新开原始 r67 父源迁移。禁止在 r68 重放旧构建、上色或失败 r66 入口。按 `data/current_controls/manifest.json` 的 r68 段读取本轮 128 个控制文件，其他几何沿用 r65 索引。轮胎用参数生成。保留 `Tool_R53NoseCage`、油箱法向供体、实时接缝、护杠开口及隐藏工具。渲染缓存、灯光和检查地面只在一次性进程使用。
+- 更改原有对象 87 个，新增 41 个，未删除。回读 1298 个对象源签名和 1286 个对象材质槽归属一致，29 张图片打包。回读后检查 79 个网格无开放边、非流形边、退化三角形和自交候选，792 组指定非配合表面无交叉，61 组安装接触存在。只覆盖列明的静态范围。
+- B/C 及全角度 1:1 仍 NOT_PASSED。62、63、69 相机均未精确认证，座侧下沿的 24 个点参与定形，不能代替全车盲测。详细说明在 [docs/owner_r68.md](docs/owner_r68.md)，本地证据在 `reconstruction_v2/qa/r68_readback*.json` 和 `qa/r68_model_history.json`。正式图只用 `renders/r68_final/`，其他 r68 候选不作为正式结果。
+
+---
+
+## 当前 r67：按 IMG 实车上色（几何控制仍为 r65，优先于以下历史）
+
+唯一正式源 `reconstruction_v2/model_history/GSX250R.blend` 已完成整车材质与版花制作。模型本地提交 `e6369805621a6a426e64eded7e99f200d0d8c844`；保存源及 Git blob SHA256 均为 `6001e55c8997dac41e893c2bde570d1caf472b50e3e7d1c50f6cc68e660636a5`。Blender MCP CLI，本轮主线程独立完成，无子智能体、无推送。
+
+- 用户明确要求上色，覆盖历史“暂不做材质”的阶段限制。蓝色金属漆、两侧白色图形/独有小标记、白黄油箱图形、荧光黄蓝轮圈条、黑灰内饰/机械件、银黑排气、透明风挡/灯罩、红尾灯/后反光、橙色灯胆及前叉标记、镜片、座垫、黄色实车牌照均已赋材质。
+- 版花来源以 IMG62/63/69 为主；使用照片限定区域的亮色图形恢复和独立色料，不整体投射环境颜色。尾侧完整 SUZUKI 字标、MOTUL 位置和不可辨小字有近似；现有外形和临时相机仍限制像素级一致，不能宣称全车 1:1。
+- 保存后回读 1128 个可见件有本轮颜色、1245 个材质槽归属一致、24 张所需图片内嵌、油箱共享供体保留。正式控制网仍沿用 r65；不要运行灰模构建入口覆盖颜色，也不要晋升失败 r66 控制。
+- 首次回读两处签名不一致来自 `DECIMATE.face_count`。随后读取已知 r65 Git blob，在仅排除这项只读输出统计后比较 1257 原有对象：源网格、变换、父级和建模参数一致。记录中主板面数统计 499605→507767、座后侧板 33918→34746；不宣称求值后全车面片逐位一致，也未重跑全车几何审计。
+- `scripts/color_owner_r67.py` 的 apply/save 仅接受原始 r65 父源，当前 r67 禁止重跑。材质权威在当前 blend、`assets/livery_r67/` 和本轮颜色入口；几何 manifest 仍属 r65。渲染求值缓存、检查灯光/地面只在一次性进程中使用，禁止保存回源。
+- 详见 `reviews/r67_owner_color.md`；本地 `qa/r67_color_{saved,canonical_geometry,readback}.json` 与 `qa/r67_model_history.json`。临时 r65 对照 blend 已移除，只维护一个正式 blend。仅确认磁盘文件更新，没有操作其他 Blender 窗口。
+
+---
+
 ## 2026-10-23：r66 外壳重建试验未通过（正式模型仍为 r65）
 
 用户采纳局部重建、多角度证明后再扩展的建议。本轮通过已安装 Blender MCP CLI 制作车头侧罩—主侧板上段—S 饰板的 A–E 五个候选，均被否决，未保存任何候选。唯一正式源仍为以下 r65，SHA256 `e2d9c1c9f3fcd96db106a5eeb22abe64067f7f7c90f6717524ea425945c72c50` 前后不变，模型提交仍为 `555deab2b6d6c3df681f56d3addbf3688cb267e2`。
