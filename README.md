@@ -36,6 +36,12 @@
 - [r68 至 r69 实拍复核与建模记录](docs/owner_r68.md)列出改动、轮廓偏差、保存检查与编辑入口。
 - [r67 车主版花](reconstruction_v2/reviews/r67_owner_color.md)、[r65 整车几何](reconstruction_v2/reviews/r65_system_refinement.md)和[r51 车头复核](reconstruction_v2/reviews/r51_system_review.md)保留各阶段说明。
 
+## 影像制作
+
+[棚拍与分件](reconstruction_v2/scripts/film_r74/prepare.py)读取本机 r74 模型，创建临时展示车牌。随后用[导演版时间线](reconstruction_v2/scripts/film_director/director.py)安排 9 个机位、仪表自检与 34 组零件的展开和复装。[音轨工程](reconstruction_v2/scripts/film_sfx/studio.py)将音效按组打包，[片尾更新](reconstruction_v2/scripts/film_sfx/twin_studio.py)单独替换发动机声。
+
+这些脚本记录本机工程的制作流程。运行需要对应版本的 Blender 工作模型、铃木展示牌、音频和中间渲染文件。
+
 ## 项目结构
 
 | 目录 | 内容 |
